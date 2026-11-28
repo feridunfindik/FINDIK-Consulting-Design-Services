@@ -1,136 +1,136 @@
 {
-  "date": "2026-11-28",
-  "generated": "2026-11-28 07:46 JST",
+  "date": "2026-11-29",
+  "generated": "2026-11-29 07:46 JST",
   "questions": [
     {
-      "question": "2人の遺体が見つかったのはどこですか。",
+      "question": "5台がからむ多重事故があったのはどこですか。",
       "options": [
-        "宮城県七ヶ宿町の山中",
-        "神奈川県の山中",
-        "横浜市の山中",
-        "千葉県柏市の山中"
+        "千葉市若葉区の千葉東金道路",
+        "千葉市花見川区の千葉東金道路",
+        "千葉市緑区の千葉東金道路",
+        "千葉市中央区の千葉東金道路"
       ],
       "answer": 0,
-      "explanation": "遺体は宮城県七ヶ宿町の山中で見つかりました。",
-      "source": "Yahoo!ニュース トピックス",
-      "url": "https://news.yahoo.co.jp/pickup/6604246?source=rss"
-    },
-    {
-      "question": "遺体の身元を確認するために、30日に何をしますか。",
-      "options": [
-        "家族への聞き取り",
-        "防犯カメラの確認",
-        "司法解剖",
-        "山中の捜索"
-      ],
-      "answer": 2,
-      "explanation": "30日に司法解剖をして身元を確認します。",
-      "source": "Yahoo!ニュース トピックス",
-      "url": "https://news.yahoo.co.jp/pickup/6604246?source=rss"
-    },
-    {
-      "question": "28日に台湾で行われるのは何ですか。",
-      "options": [
-        "国民投票",
-        "総統選挙の投票",
-        "統一地方選の投票",
-        "国会の選挙"
-      ],
-      "answer": 2,
-      "explanation": "28日に統一地方選の投票が行われます。",
+      "explanation": "事故は千葉市若葉区の千葉東金道路の上り線で起きました。",
       "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVCW2J95VCWUHBI00FM.html?ref=rss"
+      "url": "http://www.asahi.com/articles/ASVCX5QWTVCXUDCB00GM.html?ref=rss"
     },
     {
-      "question": "民進党の候補が追い上げているのはどこですか。",
+      "question": "事故で何台の車がからみましたか。",
       "options": [
-        "基隆市と新竹市",
-        "高雄市と台南市",
-        "台北市と新北市",
-        "台中市と桃園市"
+        "4台",
+        "3台",
+        "2台",
+        "5台"
       ],
-      "answer": 2,
-      "explanation": "台北市と新北市で民進党の候補が追い上げています。",
+      "answer": 3,
+      "explanation": "車5台がからむ多重事故があり、横転した車の女性2人が亡くなりました。",
       "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVCW2J95VCWUHBI00FM.html?ref=rss"
+      "url": "http://www.asahi.com/articles/ASVCX5QWTVCXUDCB00GM.html?ref=rss"
     },
     {
-      "question": "28日正午までの24時間に、関東南部で多い所で何ミリの雨が予想されていますか。",
+      "question": "台北市長選で再選したのはだれですか。",
       "options": [
-        "80ミリ",
-        "50ミリ",
-        "100ミリ",
-        "40ミリ"
-      ],
-      "answer": 2,
-      "explanation": "関東南部では多い所で100ミリの雨が予想されています。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1160421"
-    },
-    {
-      "question": "気象庁が注意を呼びかけているのは何ですか。",
-      "options": [
-        "黄砂の飛来",
-        "低い土地の浸水や川の増水",
-        "大雪による交通の乱れ",
-        "地震による津波"
+        "沈伯洋氏",
+        "蔣万安氏",
+        "何欣純氏",
+        "頼清徳氏"
       ],
       "answer": 1,
-      "explanation": "低い土地の浸水や川の増水に注意するよう呼びかけています。",
-      "source": "FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1160421"
-    },
-    {
-      "question": "11月の東京都区部の消費者物価指数は、前の年の同じ月より何％上がりましたか。",
-      "options": [
-        "2.9％",
-        "3.1％",
-        "2.6％",
-        "2.0％"
-      ],
-      "answer": 0,
-      "explanation": "前の年の同じ月より2.9％上がりました。",
+      "explanation": "台北市長選では国民党の蔣万安氏が民進党の沈伯洋氏に勝って再選しました。",
       "source": "産経新聞",
-      "url": "https://www.sankei.com/article/20261127-C7E7N5CPAFKTNORUFDYUFDFJ4U/?obOrigUrl=true"
+      "url": "https://news.yahoo.co.jp/articles/3490947263b2881caa4301e4f0ec70ede7fcd888"
     },
     {
-      "question": "消費者物価指数を発表したのはどこですか。",
+      "question": "民進党の首長ポストは、前回の5からいくつになりましたか。",
       "options": [
-        "総務省",
-        "日銀",
-        "気象庁",
-        "文部科学省"
-      ],
-      "answer": 0,
-      "explanation": "総務省が発表しました。",
-      "source": "産経新聞",
-      "url": "https://www.sankei.com/article/20261127-C7E7N5CPAFKTNORUFDYUFDFJ4U/?obOrigUrl=true"
-    },
-    {
-      "question": "JAXAの宇宙飛行士候補者の募集は、何年ぶりですか。",
-      "options": [
-        "約1年ぶり",
-        "約5年ぶり",
-        "約3年ぶり",
-        "約10年ぶり"
+        "12",
+        "10",
+        "9",
+        "8"
       ],
       "answer": 1,
-      "explanation": "2021年12月以来、約5年ぶりの募集です。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003512/"
+      "explanation": "民進党は首長ポストを前回の5から10に倍増させました。",
+      "source": "産経新聞",
+      "url": "https://news.yahoo.co.jp/articles/3490947263b2881caa4301e4f0ec70ede7fcd888"
     },
     {
-      "question": "宇宙飛行士候補者の募集で、学歴や専門はどうなっていますか。",
+      "question": "第3子が生まれた場合に給付すると提案されたのはいくらですか。",
       "options": [
-        "博士号が必要です",
-        "理系だけです",
-        "問いません",
-        "大学卒業が必要です"
+        "500万円",
+        "1000万円",
+        "100万円",
+        "300万円"
       ],
-      "answer": 2,
-      "explanation": "学歴や専門は問いません。",
+      "answer": 1,
+      "explanation": "第3子が生まれた場合に1000万円を給付する提言案を自民党がまとめました。",
+      "source": "テレビ朝日",
+      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205431.html"
+    },
+    {
+      "question": "提言案に入っている、人口政策の司令塔となる組織の名前は何ですか。",
+      "options": [
+        "人口減少庁",
+        "人口戦略庁",
+        "子ども支援庁",
+        "少子化対策庁"
+      ],
+      "answer": 1,
+      "explanation": "提言案には、人口政策の司令塔となる「人口戦略庁」の設置も入っています。",
+      "source": "テレビ朝日",
+      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205431.html"
+    },
+    {
+      "question": "29日の北海道の昼間の気温はどのくらいですか。",
+      "options": [
+        "0℃以下",
+        "15℃前後",
+        "10〜12℃",
+        "2〜4℃"
+      ],
+      "answer": 3,
+      "explanation": "北海道は昼間も2〜4℃と厳しい寒さです。",
+      "source": "ウェザーニュース",
+      "url": "https://weathernews.jp/news/202611/280221/?fm=tp_rec&tpid=202611280221"
+    },
+    {
+      "question": "関東から西日本の最高気温はどうなりますか。",
+      "options": [
+        "20℃を超える所が多い",
+        "15℃に届かない所がほとんど",
+        "25℃を超える所が多い",
+        "10℃を超える所がほとんどない"
+      ],
+      "answer": 1,
+      "explanation": "関東から西日本は晴れ間が多いものの、最高気温は15℃に届かない所がほとんどです。",
+      "source": "ウェザーニュース",
+      "url": "https://weathernews.jp/news/202611/280221/?fm=tp_rec&tpid=202611280221"
+    },
+    {
+      "question": "バースデークラブには約何人が登録していましたか。",
+      "options": [
+        "約4万人",
+        "約4000人",
+        "約40人",
+        "約400人"
+      ],
+      "answer": 1,
+      "explanation": "約4000人が登録する「バースデークラブ」を終えることを決めました。",
       "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2611/27/2000003512/"
+      "url": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/"
+    },
+    {
+      "question": "バースデークラブはどれくらい続いた制度ですか。",
+      "options": [
+        "10年",
+        "8年",
+        "3年",
+        "5年"
+      ],
+      "answer": 1,
+      "explanation": "バースデークラブは8年続いた制度です。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/"
     }
   ]
 }
