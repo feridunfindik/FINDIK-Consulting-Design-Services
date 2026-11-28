@@ -1,136 +1,136 @@
 {
-  "date": "2026-11-28",
-  "generated": "2026-11-28 08:46 JST",
+  "date": "2026-11-29",
+  "generated": "2026-11-29 08:47 JST",
   "questions": [
     {
-      "question": "Bolu Yedigöller'e günübirlik geziye giden grupta kaç kız çocuğu bulunuyordu?",
+      "question": "Petrol tankeri Hürmüz Boğazı'nın neresinde seyrediyordu?",
       "options": [
-        "Üç",
-        "On iki",
-        "On",
-        "Yedi"
-      ],
-      "answer": 2,
-      "explanation": "Özette, 14-17 yaş aralığındaki on kız çocuğu ile üç görevli personelden haber alınamadığı yazıyor.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cmx289847rl5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Kaybolan çocuklara ve personele ulaşıldığını kim açıkladı?",
-      "options": [
-        "Aile ve Sosyal Hizmetler Bakanı Göktaş",
-        "İçişleri Bakanı",
-        "Kocaeli Valisi",
-        "Bolu Belediye Başkanı"
-      ],
-      "answer": 0,
-      "explanation": "Özette, Aile ve Sosyal Hizmetler Bakanı Göktaş'ın on çocuk ve üç personele ulaşıldığını açıkladığı belirtiliyor.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cmx289847rl5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "SPK toplam ne kadar idari para cezası uygulanmasına karar verdi?",
-      "options": [
-        "55 milyon 345 bin 53 lira",
-        "49 milyon lira",
-        "107 milyon lira",
-        "106 milyon lira"
-      ],
-      "answer": 0,
-      "explanation": "Özette, Kurulun 3 gerçek ve 7 tüzel kişiye toplam 55 milyon 345 bin 53 lira idari para cezası uygulanmasına karar verdiği yazıyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/spkden-55-3-milyon-liralik-idari-para-cezasi-43393841"
-    },
-    {
-      "question": "SPK kaç gerçek kişinin lisansının iptal edilmesine karar verdi?",
-      "options": [
-        "107",
-        "9",
-        "49",
-        "106"
-      ],
-      "answer": 2,
-      "explanation": "Özette 49 gerçek kişinin lisansının iptal edildiği yazıyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/spkden-55-3-milyon-liralik-idari-para-cezasi-43393841"
-    },
-    {
-      "question": "Fırtına uyarısı hangi bölgeler için yapıldı?",
-      "options": [
-        "Karadeniz ve Akdeniz",
-        "Marmara, Kuzey Ege ve Batı Karadeniz",
-        "Doğu Anadolu ve Güneydoğu Anadolu",
-        "Akdeniz, Ege ve İç Anadolu"
-      ],
-      "answer": 1,
-      "explanation": "Özette, Meteoroloji Genel Müdürlüğünün Marmara, Kuzey Ege ve Batı Karadeniz için fırtına uyarısı yaptığı belirtiliyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/marmara-kuzey-ege-ve-bati-karadeniz-icin-firtina-uyarisi/4140991"
-    },
-    {
-      "question": "Fırtınaların etkisini ne zaman kaybetmesi bekleniyor?",
-      "options": [
-        "Bugün akşam saatlerinde",
-        "Pazar günü ilk saatlerde",
-        "Salı günü akşam saatlerinden sonra",
-        "Cuma günü sabah saatlerinde"
-      ],
-      "answer": 2,
-      "explanation": "Özette, fırtınaların salı günü akşam saatlerinden sonra etkisini kaybedeceğinin tahmin edildiği yazıyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/marmara-kuzey-ege-ve-bati-karadeniz-icin-firtina-uyarisi/4140991"
-    },
-    {
-      "question": "Kanada Yüksek Mahkemesi hangi eyaletteki laiklik yasası hakkında karar verdi?",
-      "options": [
-        "Quebec",
-        "Ontario",
-        "British Columbia",
-        "Alberta"
-      ],
-      "answer": 0,
-      "explanation": "Özette, Quebec eyaletinde kamu sektörü çalışanlarının dini semboller taşımasını yasaklayan yasanın anayasaya uygun bulunduğunu yazıyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/kanadada-basortusu-ve-dini-sembollere-yasak-onaylandi-964700.html"
-    },
-    {
-      "question": "Kanada'daki karara kim tepki gösterdi?",
-      "options": [
-        "Kanada Müslümanları Ulusal Konseyi",
-        "Kanada Başbakanı Mark Carney",
-        "Kanada Yüksek Mahkemesi",
-        "Quebec Eyalet Meclisi"
-      ],
-      "answer": 0,
-      "explanation": "Özette, Kanada Müslümanları Ulusal Konseyi'nin karara tepki gösterdiği, Başbakan Mark Carney'in ise yargı kararına saygı duyduğunu söylediği belirtiliyor.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/kanadada-basortusu-ve-dini-sembollere-yasak-onaylandi-964700.html"
-    },
-    {
-      "question": "Halk TV'ye yönelik operasyonda kaç kişi hakkında gözaltı kararı verildi?",
-      "options": [
-        "9",
-        "7",
-        "3",
-        "12"
+        "Boğaz'ın batısındaki serbest bölgede",
+        "Umman Denizi'nde",
+        "Basra Körfezi'nin açıklarında",
+        "Boğaz'ın doğusundaki yasaklı bölgede"
       ],
       "answer": 3,
-      "explanation": "Özette, İstanbul Cumhuriyet Başsavcılığının 12 kişi hakkında gözaltı kararı verdiği yazıyor.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/halk-tv-spikeri-ece-üner-gözaltına-alındı/a-80070849?maca=tur-rss-tur-all-1495-rdf"
+      "explanation": "İran ordusunun açıklamasına göre tanker, Hürmüz Boğazı'nın doğusundaki yasaklı bölgede seyrediyordu.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-964768.html"
     },
     {
-      "question": "Gözaltına alınanlar arasında kimler var?",
+      "question": "Tankerin mayına çarpmasının ardından diğer iki tanker ne yaptı?",
       "options": [
-        "Spiker Ece Üner ve eşi Deniz Bayramoğlu",
-        "Deniz Bayramoğlu ve Cafer Mahiroğlu",
-        "Cafer Mahiroğlu ve eşi",
-        "Ece Üner ve Cafer Mahiroğlu"
+        "En yakın limana sığındı",
+        "Rotalarını değiştirip Basra Körfezi'ne döndü",
+        "Hürmüz Boğazı'ndan geçmeye devam etti",
+        "Tankere yardım etmek için durdu"
+      ],
+      "answer": 1,
+      "explanation": "Aynı saatlerde iki tanker rotalarını değiştirip Basra Körfezi'ne döndü.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-964768.html"
+    },
+    {
+      "question": "NATO görevini devralan birlikte kaç F-16 savaş uçağı bulunuyor?",
+      "options": [
+        "3",
+        "10",
+        "7",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Bakanlığın açıklamasına göre birlikte 5 F-16 savaş uçağı ve 109 personel bulunuyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/turk-hava-kuvvetleri-personeli-nato-gelistirilmis-hava-polisligi-blok-73-gorevini-devraldi/4141620"
+    },
+    {
+      "question": "Türk birliği NATO görevini nerede devraldı?",
+      "options": [
+        "Bulgaristan'daki bir hava üssünde",
+        "Belçika'daki NATO karargâhında",
+        "Türkiye'deki 5'inci Ana Jet Üs Komutanlığı'nda",
+        "Romanya'nın Feteşti kentindeki Borcea 86'ncı Hava Üssü'nde"
+      ],
+      "answer": 3,
+      "explanation": "Birlik 26 Kasım'da Romanya'nın Feteşti kentindeki Borcea 86'ncı Hava Üssü'ne ulaştı ve 27 Kasım'daki törenle görevi devraldı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/turk-hava-kuvvetleri-personeli-nato-gelistirilmis-hava-polisligi-blok-73-gorevini-devraldi/4141620"
+    },
+    {
+      "question": "Özgür Özel cumhurbaşkanı adaylığıyla ilgili açıklamayı ne zaman yapacak?",
+      "options": [
+        "27 Kasım Perşembe günü",
+        "29 Kasım Cumartesi günü",
+        "1 Aralık Pazartesi günü",
+        "4 Aralık Cuma günü"
+      ],
+      "answer": 3,
+      "explanation": "Özel, 4 Aralık Cuma günü cumhurbaşkanı adaylığıyla ilgili açıklama yapacağını duyurdu.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cqrkgjz6k6x2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Mansur Yavaş, Özgür Özel ile görüşmesi hakkında ne söyledi?",
+      "options": [
+        "Hiçbir soruya yanıt vermedi",
+        "Dün görüştüklerini söyledi",
+        "Adaylık konusunda anlaştıklarını söyledi",
+        "Uzun süredir görüşmediğini ve hiçbir bilgisi olmadığını söyledi"
+      ],
+      "answer": 3,
+      "explanation": "Yavaş, Özel ile uzun süredir görüşmediğini belirterek \"Hiçbir bilgim yok\" dedi.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cqrkgjz6k6x2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "question": "Tasfiyesine karar verilen fon sayısı kaçtır?",
+      "options": [
+        "401",
+        "131",
+        "7",
+        "122"
+      ],
+      "answer": 1,
+      "explanation": "SPK'nın tasfiyesine karar verdiği fon sayısı 131'dir.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/fon-krizi-ara-ödemeler-sonrası-yatırımcıları-ne-bekliyor/a-80075848?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "27 Kasım itibarıyla 122 fonda toplam ödemenin ne kadar olması bekleniyor?",
+      "options": [
+        "199 milyar 250 milyon lira",
+        "1 milyon lira",
+        "122 milyar lira",
+        "401 milyar lira"
       ],
       "answer": 0,
-      "explanation": "Özette, spiker Ece Üner ve eşi Deniz Bayramoğlu dahil dokuz kişinin gözaltına alındığı belirtiliyor.",
+      "explanation": "Yılmaz, 27 Kasım itibarıyla 122 fonda toplam ödemenin 199 milyar 250 milyon liraya ulaşacağını açıkladı.",
       "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/halk-tv-spikeri-ece-üner-gözaltına-alındı/a-80070849?maca=tur-rss-tur-all-1495-rdf"
+      "url": "https://www.dw.com/tr/fon-krizi-ara-ödemeler-sonrası-yatırımcıları-ne-bekliyor/a-80075848?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Soğuk ve yağışlı hava hangi tarihten itibaren etkili olacak?",
+      "options": [
+        "30 Kasım Pazartesi gününden itibaren",
+        "1 Aralık Salı gününden itibaren",
+        "28 Kasım Cuma gününden itibaren",
+        "29 Kasım Pazar gününden itibaren"
+      ],
+      "answer": 3,
+      "explanation": "Meteoroloji, 29 Kasım Pazar gününden itibaren Balkanlar ve Karadeniz üzerinden gelen soğuk ve yağışlı havanın etkili olacağını duyurdu.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/kis-yuzunu-gosterecek-balkanlar-uzerinden-geliyor-tarih-verildi-uyarilar-pes-pese-yapildi-istanbul-icin-alarm-ruzgar-firtinaya-donusecek-43393902"
+    },
+    {
+      "question": "Marmara ve Kuzey Ege'de beklenen fırtınanın hızı ne kadar?",
+      "options": [
+        "Saatte 40-50 kilometre",
+        "Saatte 70-90 kilometre",
+        "Saatte 20-30 kilometre",
+        "Saatte 100-120 kilometre"
+      ],
+      "answer": 1,
+      "explanation": "Marmara ve Kuzey Ege'de bu akşamdan 1 Aralık Salı öğle saatlerine kadar saatte 70-90 kilometre hızla fırtına bekleniyor.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/gundem/kis-yuzunu-gosterecek-balkanlar-uzerinden-geliyor-tarih-verildi-uyarilar-pes-pese-yapildi-istanbul-icin-alarm-ruzgar-firtinaya-donusecek-43393902"
     }
   ]
 }
