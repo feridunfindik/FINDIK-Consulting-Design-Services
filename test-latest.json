@@ -1,136 +1,136 @@
 {
-  "date": "2026-11-29",
-  "generated": "2026-11-29 08:47 JST",
+  "date": "2026-11-30",
+  "generated": "2026-11-30 08:48 JST",
   "questions": [
     {
-      "question": "Petrol tankeri Hürmüz Boğazı'nın neresinde seyrediyordu?",
+      "question": "İspanya'daki erken genel seçimleri hangi parti kazandı?",
       "options": [
-        "Boğaz'ın batısındaki serbest bölgede",
-        "Umman Denizi'nde",
-        "Basra Körfezi'nin açıklarında",
-        "Boğaz'ın doğusundaki yasaklı bölgede"
-      ],
-      "answer": 3,
-      "explanation": "İran ordusunun açıklamasına göre tanker, Hürmüz Boğazı'nın doğusundaki yasaklı bölgede seyrediyordu.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-964768.html"
-    },
-    {
-      "question": "Tankerin mayına çarpmasının ardından diğer iki tanker ne yaptı?",
-      "options": [
-        "En yakın limana sığındı",
-        "Rotalarını değiştirip Basra Körfezi'ne döndü",
-        "Hürmüz Boğazı'ndan geçmeye devam etti",
-        "Tankere yardım etmek için durdu"
-      ],
-      "answer": 1,
-      "explanation": "Aynı saatlerde iki tanker rotalarını değiştirip Basra Körfezi'ne döndü.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-964768.html"
-    },
-    {
-      "question": "NATO görevini devralan birlikte kaç F-16 savaş uçağı bulunuyor?",
-      "options": [
-        "3",
-        "10",
-        "7",
-        "5"
-      ],
-      "answer": 3,
-      "explanation": "Bakanlığın açıklamasına göre birlikte 5 F-16 savaş uçağı ve 109 personel bulunuyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/turk-hava-kuvvetleri-personeli-nato-gelistirilmis-hava-polisligi-blok-73-gorevini-devraldi/4141620"
-    },
-    {
-      "question": "Türk birliği NATO görevini nerede devraldı?",
-      "options": [
-        "Bulgaristan'daki bir hava üssünde",
-        "Belçika'daki NATO karargâhında",
-        "Türkiye'deki 5'inci Ana Jet Üs Komutanlığı'nda",
-        "Romanya'nın Feteşti kentindeki Borcea 86'ncı Hava Üssü'nde"
-      ],
-      "answer": 3,
-      "explanation": "Birlik 26 Kasım'da Romanya'nın Feteşti kentindeki Borcea 86'ncı Hava Üssü'ne ulaştı ve 27 Kasım'daki törenle görevi devraldı.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/turk-hava-kuvvetleri-personeli-nato-gelistirilmis-hava-polisligi-blok-73-gorevini-devraldi/4141620"
-    },
-    {
-      "question": "Özgür Özel cumhurbaşkanı adaylığıyla ilgili açıklamayı ne zaman yapacak?",
-      "options": [
-        "27 Kasım Perşembe günü",
-        "29 Kasım Cumartesi günü",
-        "1 Aralık Pazartesi günü",
-        "4 Aralık Cuma günü"
-      ],
-      "answer": 3,
-      "explanation": "Özel, 4 Aralık Cuma günü cumhurbaşkanı adaylığıyla ilgili açıklama yapacağını duyurdu.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cqrkgjz6k6x2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Mansur Yavaş, Özgür Özel ile görüşmesi hakkında ne söyledi?",
-      "options": [
-        "Hiçbir soruya yanıt vermedi",
-        "Dün görüştüklerini söyledi",
-        "Adaylık konusunda anlaştıklarını söyledi",
-        "Uzun süredir görüşmediğini ve hiçbir bilgisi olmadığını söyledi"
-      ],
-      "answer": 3,
-      "explanation": "Yavaş, Özel ile uzun süredir görüşmediğini belirterek \"Hiçbir bilgim yok\" dedi.",
-      "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cqrkgjz6k6x2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "question": "Tasfiyesine karar verilen fon sayısı kaçtır?",
-      "options": [
-        "401",
-        "131",
-        "7",
-        "122"
-      ],
-      "answer": 1,
-      "explanation": "SPK'nın tasfiyesine karar verdiği fon sayısı 131'dir.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/fon-krizi-ara-ödemeler-sonrası-yatırımcıları-ne-bekliyor/a-80075848?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "question": "27 Kasım itibarıyla 122 fonda toplam ödemenin ne kadar olması bekleniyor?",
-      "options": [
-        "199 milyar 250 milyon lira",
-        "1 milyon lira",
-        "122 milyar lira",
-        "401 milyar lira"
+        "Halk Partisi",
+        "Sosyalist Parti",
+        "Yeşiller Partisi",
+        "Vox"
       ],
       "answer": 0,
-      "explanation": "Yılmaz, 27 Kasım itibarıyla 122 fonda toplam ödemenin 199 milyar 250 milyon liraya ulaşacağını açıkladı.",
-      "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/fon-krizi-ara-ödemeler-sonrası-yatırımcıları-ne-bekliyor/a-80075848?maca=tur-rss-tur-all-1495-rdf"
+      "explanation": "Özete göre erken genel seçimleri merkez sağdaki Halk Partisi kazandı.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Soğuk ve yağışlı hava hangi tarihten itibaren etkili olacak?",
+      "question": "Halk Partisi'nin oy oranı hakkında özet ne söylüyor?",
       "options": [
-        "30 Kasım Pazartesi gününden itibaren",
-        "1 Aralık Salı gününden itibaren",
-        "28 Kasım Cuma gününden itibaren",
-        "29 Kasım Pazar gününden itibaren"
+        "Oyların yüzde 32'sinden azını alması bekleniyor",
+        "Oyların yüzde 22'sinden fazlasını alması bekleniyor",
+        "Oyların yüzde 42'sinden fazlasını alması bekleniyor",
+        "Oyların yüzde 32'sinden fazlasını alması bekleniyor"
       ],
       "answer": 3,
-      "explanation": "Meteoroloji, 29 Kasım Pazar gününden itibaren Balkanlar ve Karadeniz üzerinden gelen soğuk ve yağışlı havanın etkili olacağını duyurdu.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/kis-yuzunu-gosterecek-balkanlar-uzerinden-geliyor-tarih-verildi-uyarilar-pes-pese-yapildi-istanbul-icin-alarm-ruzgar-firtinaya-donusecek-43393902"
+      "explanation": "Özete göre Halk Partisi'nin oyların yüzde 32'sinden fazlasını alması bekleniyor.",
+      "source": "BBC Türkçe",
+      "url": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Marmara ve Kuzey Ege'de beklenen fırtınanın hızı ne kadar?",
+      "question": "Hürmüz Boğazı'nda bugün kaç petrol tankeri deniz mayınına çarptı?",
       "options": [
-        "Saatte 40-50 kilometre",
-        "Saatte 70-90 kilometre",
-        "Saatte 20-30 kilometre",
-        "Saatte 100-120 kilometre"
+        "İki",
+        "Dört",
+        "Üç",
+        "Bir"
+      ],
+      "answer": 2,
+      "explanation": "Özete göre bugün üçüncü bir petrol tankeri mayına çarparak patladı; sabah saatlerinde de iki tanker alev almıştı.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/dunya/iran-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi-43395547"
+    },
+    {
+      "question": "Üçüncü tanker mayına nerede çarptı?",
+      "options": [
+        "Hürmüz Boğazı'nın kuzeyinde",
+        "Umman'a ait Ganem Adası'na 20 kilometre mesafede",
+        "Basra Körfezi'nin ortasında",
+        "Umman'a ait Ganem Adası'na 2 kilometre mesafede"
+      ],
+      "answer": 3,
+      "explanation": "Özete göre tanker, Umman'a ait Ganem Adası'na 2 kilometre mesafede mayına çarptı.",
+      "source": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/dunya/iran-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi-43395547"
+    },
+    {
+      "question": "Asgari Ücret Tespit Komisyonu'nun kararını ne zamana kadar açıklaması bekleniyor?",
+      "options": [
+        "1 Ocak'a kadar",
+        "1 Aralık'a kadar",
+        "31 Aralık'a kadar",
+        "15 Aralık'a kadar"
+      ],
+      "answer": 2,
+      "explanation": "Özete göre komisyonun kararını 31 Aralık'a kadar açıklaması bekleniyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html"
+    },
+    {
+      "question": "Yeni asgari ücret ne zaman yürürlüğe girecek?",
+      "options": [
+        "1 Aralık 2026'da",
+        "31 Aralık 2026'da",
+        "1 Ocak 2027'de",
+        "1 Şubat 2027'de"
+      ],
+      "answer": 2,
+      "explanation": "Özete göre yeni ücret 1 Ocak 2027'de yürürlüğe girecek.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html"
+    },
+    {
+      "question": "Çatalca'da sel nedeniyle mahsur kalan kaç kişi kurtarıldı?",
+      "options": [
+        "66 kişi",
+        "16 kişi",
+        "56 kişi",
+        "76 kişi"
+      ],
+      "answer": 0,
+      "explanation": "Özete göre Çatalca'da Karamandere'nin taşması sonucu mahsur kalan 66 kişi kurtarıldı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-kuvvetli-ruzgar-ve-yagis-hayati-olumsuz-etkiliyor/4141896"
+    },
+    {
+      "question": "İstanbul'daki kuvvetli rüzgar ve yağışa ne yol açtı?",
+      "options": [
+        "Balkanlar'dan gelen yağmur bulutu",
+        "Karadeniz'den gelen nemli hava",
+        "Akdeniz'den gelen sıcak hava dalgası",
+        "Sibirya kökenli soğuk hava dalgası"
+      ],
+      "answer": 3,
+      "explanation": "Özete göre Sibirya kökenli soğuk hava dalgası İstanbul'da kuvvetli rüzgar ve yağışa yol açtı.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/istanbulda-kuvvetli-ruzgar-ve-yagis-hayati-olumsuz-etkiliyor/4141896"
+    },
+    {
+      "question": "Kartal'daki ortak eyleme kimler katıldı?",
+      "options": [
+        "Yalnızca siyasi partiler",
+        "Farklı sendikalar ve basın örgütleri",
+        "Yalnızca öğrenci kulüpleri",
+        "Yalnızca emekli dernekleri"
       ],
       "answer": 1,
-      "explanation": "Marmara ve Kuzey Ege'de bu akşamdan 1 Aralık Salı öğle saatlerine kadar saatte 70-90 kilometre hızla fırtına bekleniyor.",
-      "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/gundem/kis-yuzunu-gosterecek-balkanlar-uzerinden-geliyor-tarih-verildi-uyarilar-pes-pese-yapildi-istanbul-icin-alarm-ruzgar-firtinaya-donusecek-43393902"
+      "explanation": "Özete göre farklı sendikalar ve basın örgütlerinden binlerce kişi Kartal'da ortak eylem düzenledi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/sendikalardan-kartal-da-ortak-eylem-gündem-fon-krizi-ve-asgari-ücret/a-80090770?maca=tur-rss-tur-all-1495-rdf"
+    },
+    {
+      "question": "Eylemciler neye tepki gösterdi?",
+      "options": [
+        "Yeni vergi indirimlerine",
+        "Düşük maaşlara, işçi ölümlerine ve fon kriziyle ortaya çıkan yolsuzluğa",
+        "Basın özgürlüğünün genişletilmesine",
+        "Yüksek maaşlara ve işçi alımlarına"
+      ],
+      "answer": 1,
+      "explanation": "Özete göre katılımcılar düşük maaşlara, işçi ölümlerine ve fon kriziyle ortaya çıkan yolsuzluğa tepki gösterdi.",
+      "source": "DW Türkçe",
+      "url": "https://www.dw.com/tr/sendikalardan-kartal-da-ortak-eylem-gündem-fon-krizi-ve-asgari-ücret/a-80090770?maca=tur-rss-tur-all-1495-rdf"
     }
   ]
 }
