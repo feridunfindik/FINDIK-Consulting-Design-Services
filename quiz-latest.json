@@ -1,136 +1,136 @@
 {
-  "date": "2026-11-29",
-  "generated": "2026-11-29 07:46 JST",
+  "date": "2026-11-30",
+  "generated": "2026-11-30 07:46 JST",
   "questions": [
     {
-      "question": "5台がからむ多重事故があったのはどこですか。",
+      "question": "外に持ち出された利用者の名前やメールアドレスなどは、およそ何件でしたか。",
       "options": [
-        "千葉市若葉区の千葉東金道路",
-        "千葉市花見川区の千葉東金道路",
-        "千葉市緑区の千葉東金道路",
-        "千葉市中央区の千葉東金道路"
+        "51万6564件",
+        "51万8100件",
+        "11万8100件",
+        "11万6564件"
       ],
       "answer": 0,
-      "explanation": "事故は千葉市若葉区の千葉東金道路の上り線で起きました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVCX5QWTVCXUDCB00GM.html?ref=rss"
+      "explanation": "名前やメールアドレスなど51万6564件が外に持ち出されました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/"
     },
     {
-      "question": "事故で何台の車がからみましたか。",
+      "question": "運営会社のGMOペパボは、対象のパスワードをどうしましたか。",
       "options": [
-        "4台",
-        "3台",
-        "2台",
-        "5台"
+        "そのままにしておいた",
+        "25日に強制的に変えた",
+        "利用者に自分で変えるよう頼んだ",
+        "返金した"
+      ],
+      "answer": 1,
+      "explanation": "対象のパスワードは25日に強制的に変えられました。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/"
+    },
+    {
+      "question": "核兵器を禁じる条約の見直し会議が始まるのはどこですか。",
+      "options": [
+        "広島市",
+        "長崎市",
+        "アメリカのニューヨーク",
+        "アメリカのワシントン"
+      ],
+      "answer": 2,
+      "explanation": "会議は30日からアメリカのニューヨークで始まります。",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261129de83152"
+    },
+    {
+      "question": "広島市と長崎市が訴えるのは何ですか。",
+      "options": [
+        "条約をやめること",
+        "会議を中止すること",
+        "条約に参加する国を増やすことが急務だ",
+        "核兵器を増やすこと"
+      ],
+      "answer": 2,
+      "explanation": "広島市と長崎市は、条約に参加する国を増やすことが急務だと訴える考えです。",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261129de83152"
+    },
+    {
+      "question": "千葉東金道路の事故があったのはいつですか。",
+      "options": [
+        "28日朝7時20分ごろ",
+        "30日夜7時20分ごろ",
+        "28日夜7時20分ごろ",
+        "29日夜7時20分ごろ"
+      ],
+      "answer": 2,
+      "explanation": "28日夜7時20分ごろ、千葉市若葉区の千葉東金道路で事故がありました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1161601?obtp_src=FNNjp_AR_1&obOrigUrl=true"
+    },
+    {
+      "question": "横転した軽自動車に乗っていた女性は何歳と何歳でしたか。",
+      "options": [
+        "22歳と24歳",
+        "20歳と22歳",
+        "22歳と28歳",
+        "24歳と28歳"
+      ],
+      "answer": 0,
+      "explanation": "軽自動車に乗っていた22歳と24歳の女性2人が亡くなりました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1161601?obtp_src=FNNjp_AR_1&obOrigUrl=true"
+    },
+    {
+      "question": "30日の関東や東海の朝はどうなりますか。",
+      "options": [
+        "雨が強く降る",
+        "雪がたくさん降る",
+        "冷え込みが強くなる",
+        "気温が上がる"
+      ],
+      "answer": 2,
+      "explanation": "関東や東海は朝の冷え込みが強く、最低気温は5度を下回る所もあります。",
+      "source": "ウェザーニュース",
+      "url": "https://weathernews.jp/news/202611/290191/?fm=tp_rec&tpid=202611290191"
+    },
+    {
+      "question": "30日に雨や雪が降りやすいのはどこですか。",
+      "options": [
+        "東海",
+        "西日本",
+        "関東",
+        "北日本の日本海側"
       ],
       "answer": 3,
-      "explanation": "車5台がからむ多重事故があり、横転した車の女性2人が亡くなりました。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVCX5QWTVCXUDCB00GM.html?ref=rss"
+      "explanation": "北日本の日本海側では雨や雪が降りやすいでしょう。",
+      "source": "ウェザーニュース",
+      "url": "https://weathernews.jp/news/202611/290191/?fm=tp_rec&tpid=202611290191"
     },
     {
-      "question": "台北市長選で再選したのはだれですか。",
+      "question": "中村敬斗選手が先制ゴールを決めたのは何分でしたか。",
       "options": [
-        "沈伯洋氏",
-        "蔣万安氏",
-        "何欣純氏",
-        "頼清徳氏"
-      ],
-      "answer": 1,
-      "explanation": "台北市長選では国民党の蔣万安氏が民進党の沈伯洋氏に勝って再選しました。",
-      "source": "産経新聞",
-      "url": "https://news.yahoo.co.jp/articles/3490947263b2881caa4301e4f0ec70ede7fcd888"
-    },
-    {
-      "question": "民進党の首長ポストは、前回の5からいくつになりましたか。",
-      "options": [
-        "12",
-        "10",
-        "9",
-        "8"
-      ],
-      "answer": 1,
-      "explanation": "民進党は首長ポストを前回の5から10に倍増させました。",
-      "source": "産経新聞",
-      "url": "https://news.yahoo.co.jp/articles/3490947263b2881caa4301e4f0ec70ede7fcd888"
-    },
-    {
-      "question": "第3子が生まれた場合に給付すると提案されたのはいくらですか。",
-      "options": [
-        "500万円",
-        "1000万円",
-        "100万円",
-        "300万円"
-      ],
-      "answer": 1,
-      "explanation": "第3子が生まれた場合に1000万円を給付する提言案を自民党がまとめました。",
-      "source": "テレビ朝日",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205431.html"
-    },
-    {
-      "question": "提言案に入っている、人口政策の司令塔となる組織の名前は何ですか。",
-      "options": [
-        "人口減少庁",
-        "人口戦略庁",
-        "子ども支援庁",
-        "少子化対策庁"
-      ],
-      "answer": 1,
-      "explanation": "提言案には、人口政策の司令塔となる「人口戦略庁」の設置も入っています。",
-      "source": "テレビ朝日",
-      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205431.html"
-    },
-    {
-      "question": "29日の北海道の昼間の気温はどのくらいですか。",
-      "options": [
-        "0℃以下",
-        "15℃前後",
-        "10〜12℃",
-        "2〜4℃"
+        "71分",
+        "86分",
+        "23分",
+        "15分"
       ],
       "answer": 3,
-      "explanation": "北海道は昼間も2〜4℃と厳しい寒さです。",
-      "source": "ウェザーニュース",
-      "url": "https://weathernews.jp/news/202611/280221/?fm=tp_rec&tpid=202611280221"
+      "explanation": "中村敬斗選手が15分に先制ゴールを決めました。",
+      "source": "TOUCHLINE",
+      "url": "https://touchline-soccer.com/article/lyon-as-monaco-1-3-result-20261130-76389"
     },
     {
-      "question": "関東から西日本の最高気温はどうなりますか。",
+      "question": "リヨンとモナコの試合の結果はどうなりましたか。",
       "options": [
-        "20℃を超える所が多い",
-        "15℃に届かない所がほとんど",
-        "25℃を超える所が多い",
-        "10℃を超える所がほとんどない"
+        "1対1で引き分けた",
+        "0対0で引き分けた",
+        "リヨンが3対1で勝った",
+        "リヨンが1対3で逆転負けした"
       ],
-      "answer": 1,
-      "explanation": "関東から西日本は晴れ間が多いものの、最高気温は15℃に届かない所がほとんどです。",
-      "source": "ウェザーニュース",
-      "url": "https://weathernews.jp/news/202611/280221/?fm=tp_rec&tpid=202611280221"
-    },
-    {
-      "question": "バースデークラブには約何人が登録していましたか。",
-      "options": [
-        "約4万人",
-        "約4000人",
-        "約40人",
-        "約400人"
-      ],
-      "answer": 1,
-      "explanation": "約4000人が登録する「バースデークラブ」を終えることを決めました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/"
-    },
-    {
-      "question": "バースデークラブはどれくらい続いた制度ですか。",
-      "options": [
-        "10年",
-        "8年",
-        "3年",
-        "5年"
-      ],
-      "answer": 1,
-      "explanation": "バースデークラブは8年続いた制度です。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/"
+      "answer": 3,
+      "explanation": "モナコに後半に2点を決められ、リヨンは1対3で逆転負けしました。",
+      "source": "TOUCHLINE",
+      "url": "https://touchline-soccer.com/article/lyon-as-monaco-1-3-result-20261130-76389"
     }
   ]
 }
