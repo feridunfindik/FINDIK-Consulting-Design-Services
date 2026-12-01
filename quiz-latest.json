@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-01",
-  "generated": "2026-12-01 07:45 JST",
+  "date": "2026-12-02",
+  "generated": "2026-12-02 07:43 JST",
   "questions": [
     {
-      "question": "金正恩総書記が中国に向けて平壌を出発したのはいつですか。",
+      "question": "サッカーのU-17ワールドカップで、日本が韓国に勝ったスコアはどれですか。",
       "options": [
-        "12月1日朝",
-        "11月30日夕方",
-        "11月29日夜",
-        "12月1日夕方"
-      ],
-      "answer": 1,
-      "explanation": "要約によると、金正恩総書記は11月30日夕方に平壌を出発しました。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604625?source=rss"
-    },
-    {
-      "question": "金正恩総書記はだれの招きを受けて中国を訪れますか。",
-      "options": [
-        "韓国の大統領",
-        "習近平国家主席",
-        "朝鮮中央通信",
-        "崔善姫外相"
-      ],
-      "answer": 1,
-      "explanation": "習近平国家主席の招きを受けて訪中すると要約に書かれています。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604625?source=rss"
-    },
-    {
-      "question": "ハウス食品グループが壱番屋を売却する相手はどこですか。",
-      "options": [
-        "アメリカの投資ファンドKKR",
-        "イギリスの投資ファンド",
-        "中国の投資ファンド",
-        "日本の投資ファンド"
-      ],
-      "answer": 0,
-      "explanation": "アメリカの投資ファンドKKRに売却すると発表されました。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261130-ISQ2U2BG4BM73EK5RAP2DZYTPE/?obOrigUrl=true"
-    },
-    {
-      "question": "KKRの買い付け価格は1株いくらですか。",
-      "options": [
-        "1250円",
-        "710円",
-        "710億円",
-        "1250億円"
-      ],
-      "answer": 0,
-      "explanation": "買い付け価格は1株1250円です。",
-      "source": "産経ニュース",
-      "url": "https://www.sankei.com/article/20261130-ISQ2U2BG4BM73EK5RAP2DZYTPE/?obOrigUrl=true"
-    },
-    {
-      "question": "グーグルが大幅に広げると発表したのは何ですか。",
-      "options": [
-        "SMS認証を使って自分で復旧できる場合",
-        "Gmailの保存容量",
-        "AI開発環境の利用",
-        "アカウントの新規作成"
-      ],
-      "answer": 0,
-      "explanation": "誤って止められた人がSMS認証で自分で復旧できる場合を広げると発表しました。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/"
-    },
-    {
-      "question": "アカウントが止まった原因について、グーグルはどう説明しましたか。",
-      "options": [
-        "利用者が規約に違反したため",
-        "AI開発環境の利用が原因",
-        "システムの更新作業のため",
-        "自社のミスで、AIの利用とは関係ない"
-      ],
-      "answer": 3,
-      "explanation": "グーグルは「自社のミスで、AIの利用とは関係ない」と説明しています。",
-      "source": "ITmedia NEWS",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/"
-    },
-    {
-      "question": "学科試験の1日の上限はどう変わりますか。",
-      "options": [
-        "830人から670人に減る",
-        "670人のまま変わらない",
-        "670人から830人に増える",
-        "830人から1000人に増える"
+        "2対0",
+        "3対1",
+        "3対0",
+        "1対0"
       ],
       "answer": 2,
-      "explanation": "1日の上限を670人から830人にします。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVCZ2K0MVCZUTIL005M.html?ref=rss"
+      "explanation": "日本は韓国に3対0で勝ちました。",
+      "source": "Yahoo!ニュース トピックス",
+      "url": "https://news.yahoo.co.jp/pickup/6604737?source=rss"
     },
     {
-      "question": "予約枠を増やすのはいつまでですか。",
+      "question": "韓国はグループステージでどのような成績でしたか。",
       "options": [
-        "来年1月末まで",
-        "ずっと",
-        "今年12月末まで",
-        "来年3月末まで"
-      ],
-      "answer": 0,
-      "explanation": "来年1月末までの2か月間、枠を増やします。",
-      "source": "朝日新聞",
-      "url": "http://www.asahi.com/articles/ASVCZ2K0MVCZUTIL005M.html?ref=rss"
-    },
-    {
-      "question": "申請件数は都の想定の何倍になりましたか。",
-      "options": [
-        "3倍",
-        "2倍",
-        "1.2倍",
-        "1.5倍"
+        "1勝2敗だった",
+        "全敗した",
+        "引き分けばかりだった",
+        "全勝で勝ち上がった"
       ],
       "answer": 3,
-      "explanation": "申請件数が都の想定の1.5倍にのぼりました。",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83416"
+      "explanation": "韓国はグループステージを全勝で勝ち上がってきた相手でした。",
+      "source": "Yahoo!ニュース トピックス",
+      "url": "https://news.yahoo.co.jp/pickup/6604737?source=rss"
     },
     {
-      "question": "東京の出産のうち、無痛分べんの割合はどうなっていますか。",
+      "question": "「書道」が登録されることになったのは何ですか。",
       "options": [
-        "40％を下回っている",
-        "40％を超えている",
-        "10％ほど",
-        "40％ちょうど"
+        "ユネスコの世界記憶遺産",
+        "ユネスコの世界遺産",
+        "ユネスコの無形文化遺産",
+        "ユネスコのジオパーク"
+      ],
+      "answer": 2,
+      "explanation": "書道はユネスコの無形文化遺産に登録されることが決まりました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1162949"
+    },
+    {
+      "question": "登録を決めた政府間委員会はどこで開かれましたか。",
+      "options": [
+        "日本・東京",
+        "韓国・ソウル",
+        "フランス・パリ",
+        "中国・アモイ"
+      ],
+      "answer": 3,
+      "explanation": "1日に中国・アモイで開かれた政府間委員会で決定しました。",
+      "source": "FNNプライムオンライン",
+      "url": "https://www.fnn.jp/articles/-/1162949"
+    },
+    {
+      "question": "浜岡原子力発電所をめぐる問題は、どのようなものですか。",
+      "options": [
+        "原発を新しく建てた",
+        "審査でデータを改ざんした",
+        "電気の供給を止めた",
+        "作業員の数を減らした"
       ],
       "answer": 1,
-      "explanation": "東京では無痛分べんの割合が40％を超え、全国で最も高くなっています。",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83416"
+      "explanation": "中部電力が浜岡原子力発電所の審査でデータを改ざんしていた問題です。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84143"
+    },
+    {
+      "question": "原子力規制庁はこの問題をどう評価する方針ですか。",
+      "options": [
+        "保安規定への違反が最も深刻なレベルにあたると評価する",
+        "まだ何も決めていない",
+        "違反はないと評価する",
+        "軽い注意ですませる"
+      ],
+      "answer": 0,
+      "explanation": "原子力規制庁は、保安規定への違反が最も深刻なレベルにあたると評価する方針を決めました。",
+      "source": "NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84143"
+    },
+    {
+      "question": "「日本版DBS」はどのような仕組みですか。",
+      "options": [
+        "子どもと接する仕事に就く人の性犯罪歴を雇用主が確認する仕組み",
+        "教員の給料を決める仕組み",
+        "学校の給食を管理する仕組み",
+        "子どもの成績を記録する仕組み"
+      ],
+      "answer": 0,
+      "explanation": "日本版DBSは、子どもと接する仕事に就く人の性犯罪歴を雇用主が確認する仕組みです。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/"
+    },
+    {
+      "question": "犯歴の確認は、いつからを目指すとされていますか。",
+      "options": [
+        "2027年4月から",
+        "2026年12月から",
+        "2029年4月から",
+        "2028年4月から"
+      ],
+      "answer": 3,
+      "explanation": "犯歴の確認は2028年4月からを目指します。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/"
+    },
+    {
+      "question": "事件が起きたのはどこですか。",
+      "options": [
+        "東京・JR馬喰町駅のホーム",
+        "名古屋駅のホーム",
+        "東京・新宿駅のホーム",
+        "大阪・梅田駅のホーム"
+      ],
+      "answer": 0,
+      "explanation": "東京・JR馬喰町駅のホームで事件が起きました。",
+      "source": "テレビ朝日 news",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000551836.html"
+    },
+    {
+      "question": "逮捕された男は、どのような駅を狙ったと話しているということです。",
+      "options": [
+        "新しい駅",
+        "ホームドアのある駅",
+        "ホームドアの設置がない駅",
+        "人が多い大きな駅"
+      ],
+      "answer": 2,
+      "explanation": "男は「ホームドアの設置がない駅を狙った」と話しているということです。",
+      "source": "テレビ朝日 news",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000551836.html"
     }
   ]
 }
