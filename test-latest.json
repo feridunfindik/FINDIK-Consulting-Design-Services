@@ -1,136 +1,136 @@
 {
-  "date": "2026-12-01",
-  "generated": "2026-12-01 08:49 JST",
+  "date": "2026-12-02",
+  "generated": "2026-12-02 08:44 JST",
   "questions": [
     {
-      "question": "Milli Savunma Bakanı Yaşar Güler, ABD Savunma Bakanı Pete Hegseth ile nerede görüştü?",
+      "question": "Trump'a göre Türkiye, F-35 savaş uçaklarını alabilmek için hangi sistemden kurtulmayı kabul etti?",
       "options": [
-        "Pentagon'da",
-        "Ankara'da",
-        "Beyaz Saray'da",
-        "NATO karargâhında"
-      ],
-      "answer": 0,
-      "explanation": "Güler ile Hegseth, Pentagon'da bir araya geldi.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374"
-    },
-    {
-      "question": "Güler'e göre Türkiye'nin en önemli stratejik hedefleri arasında ne yer alıyor?",
-      "options": [
-        "Pentagon'da bir üs kurmak",
-        "F-16 programından çıkmak",
-        "100 tanklık sipariş vermek",
-        "F-35 programına dönmek ve 100 uçaklık siparişin yerine getirilmesi"
+        "Çin yapımı HQ-9 hava savunma sistemleri",
+        "Rus yapımı S-300 hava savunma sistemleri",
+        "Amerikan yapımı Patriot hava savunma sistemleri",
+        "Rus yapımı S-400 hava savunma sistemleri"
       ],
       "answer": 3,
-      "explanation": "Türkiye'nin F-35 programına dönmesi ve 100 uçaklık siparişin yerine getirilmesi, en önemli stratejik hedefler arasında yer alıyor.",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374"
-    },
-    {
-      "question": "Kırklareli'nin hangi ilçelerinde 1 Aralık Salı günü tüm eğitim kurumlarında eğitime ara verildi?",
-      "options": [
-        "Kofçaz ve Vize",
-        "Vize ve Gerze",
-        "Kofçaz ve Demirköy",
-        "Gerze ve Vize"
-      ],
-      "answer": 0,
-      "explanation": "Kırklareli'nin Kofçaz ve Vize ilçelerinde 1 Aralık Salı günü tüm eğitim kurumlarında eğitime ara verildi.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/kirklareli-ve-sinopun-bazi-ilcelerinde-egitime-bir-gun-ara-verildi-964947.html"
-    },
-    {
-      "question": "Sinop'un Gerze ilçesinde taşımalı eğitim kapsamında kaç köydeki öğrenciler okula gitmeyecek?",
-      "options": [
-        "17",
-        "27",
-        "7",
-        "11"
-      ],
-      "answer": 0,
-      "explanation": "Gerze ilçesinde taşımalı eğitime bir gün ara verildi; 17 köydeki öğrenciler okula gitmeyecek.",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/turkiye/kirklareli-ve-sinopun-bazi-ilcelerinde-egitime-bir-gun-ara-verildi-964947.html"
-    },
-    {
-      "question": "Dünyanın ilk küresel savunma bankasının kuruluş anlaşması nerede imzalandı?",
-      "options": [
-        "Lüksemburg'da",
-        "Ankara'da",
-        "Paris'te",
-        "Brüksel'de"
-      ],
-      "answer": 0,
-      "explanation": "Dokuz ülke, Lüksemburg'da dünyanın ilk küresel savunma bankasının kuruluş anlaşmasını imzaladı.",
+      "explanation": "Özete göre Trump, Türkiye'nin F-35'leri alabilmek için Rus yapımı S-400 sistemlerinden kurtulmayı kabul ettiğini söyledi.",
       "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/türkiye-dâhil-9-ülke-dünyanın-ilk-savunma-bankasını-kuruyor/a-80100995?maca=tur-rss-tur-all-1495-rdf"
+      "url": "https://www.dw.com/tr/trump-tan-f-35-açıklaması-türkiye-s-400-lerden-kurtulmayı-kabul-etti/a-80111159?maca=tur-rss-tur-all-1495-rdf"
     },
     {
-      "question": "Savunma, Güvenlik ve Dayanıklılık Bankası toplamda ne kadar toplamayı hedefliyor?",
+      "question": "Trump, F-35 açıklamasını yaparken Beyaz Saray'da kimi ağırlıyordu?",
       "options": [
-        "10 milyar avro",
-        "4 milyar avro",
-        "40 milyar avro",
-        "100 milyar avro"
+        "Çin Devlet Başkanı Şi Cinping'i",
+        "Rusya Devlet Başkanı Vladimir Putin'i",
+        "Ukrayna Devlet Başkanı Volodimir Zelenskiy'i",
+        "Azerbaycan Cumhurbaşkanı İlham Aliyev'i"
       ],
       "answer": 3,
-      "explanation": "Banka, toplam 100 milyar avro toplamayı hedefliyor.",
+      "explanation": "Özet, Trump'ın açıklamayı Beyaz Saray'da Azerbaycan Cumhurbaşkanı İlham Aliyev'i ağırlarken yaptığını belirtiyor.",
       "source": "DW Türkçe",
-      "url": "https://www.dw.com/tr/türkiye-dâhil-9-ülke-dünyanın-ilk-savunma-bankasını-kuruyor/a-80100995?maca=tur-rss-tur-all-1495-rdf"
+      "url": "https://www.dw.com/tr/trump-tan-f-35-açıklaması-türkiye-s-400-lerden-kurtulmayı-kabul-etti/a-80111159?maca=tur-rss-tur-all-1495-rdf"
     },
     {
-      "question": "Kuzey Kore'de şık barbekü restoranları hangi aydan bu yana açılıyor?",
+      "question": "Kar yağışı nedeniyle eğitime ara verilen illerden biri hangisidir?",
       "options": [
-        "Mart",
-        "Haziran",
-        "Eylül",
-        "Ocak"
+        "İzmir",
+        "Bursa",
+        "Antalya",
+        "Konya"
+      ],
+      "answer": 3,
+      "explanation": "Özet, Hakkari, Konya, Tekirdağ ve Kırklareli'nin bazı ilçelerinde 2 Aralık'ta eğitime ara verildiğini belirtiyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html"
+    },
+    {
+      "question": "Konya'da eğitime ara verilen ilçelerden biri hangisidir?",
+      "options": [
+        "Meram",
+        "Selçuklu",
+        "Karatay",
+        "Beyşehir"
+      ],
+      "answer": 3,
+      "explanation": "Özet, Konya'da Beyşehir, Doğanhisar, Derebucak, Ilgın, Cihanbeyli ve Seydişehir'de okulların bir gün tatil edildiğini belirtiyor.",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html"
+    },
+    {
+      "question": "Beşiktaş'taki gece kulübü yangını hangi tarihte çıktı?",
+      "options": [
+        "2 Mayıs 2024",
+        "2 Nisan 2023",
+        "2 Nisan 2024",
+        "12 Nisan 2024"
       ],
       "answer": 2,
-      "explanation": "Kuzey Kore'de eylül ayından bu yana bir düzineden fazla şık barbekü restoranı açıldı.",
+      "explanation": "Özet, yangının 2 Nisan 2024'te çıktığını ve 29 kişinin öldüğünü belirtiyor.",
       "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cmlydkewzk5ro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Kuzey Kore'de yaklaşık kaç milyon kişi yetersiz besleniyor?",
+      "question": "Savcı, 5 sanık için 'olası kastla kasten öldürme' suçundan kaç kez 20 ila 25 yıl hapis istedi?",
       "options": [
-        "40 milyon",
-        "11 milyon",
-        "1 milyon",
-        "4 milyon"
+        "28'er kez",
+        "17'şer kez",
+        "22'şer kez",
+        "29'ar kez"
       ],
-      "answer": 1,
-      "explanation": "Nüfusun yüzde 40'ından fazlası, yaklaşık 11 milyon kişi yetersiz besleniyor.",
+      "answer": 0,
+      "explanation": "Özet, savcının 5 sanık için 28'er kez 20 ila 25 yıl hapis istediğini belirtiyor.",
       "source": "BBC Türkçe",
-      "url": "https://www.bbc.com/turkce/articles/cmlydkewzk5ro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "question": "Galatasaray'ı 1-0 öne geçiren golü kim attı?",
+      "question": "Üçüncü çeyrekte tarım sektörü yüzde kaç büyüdü?",
       "options": [
-        "Orkun Kökçü",
-        "Wilfred Ndidi",
-        "Dusan Vlahovic",
-        "Barış Alper Yılmaz"
+        "Yüzde 19",
+        "Yüzde 24",
+        "Yüzde 143",
+        "Yüzde 90"
       ],
-      "answer": 3,
-      "explanation": "Wilfred Ndidi'nin hatasını değerlendiren Barış Alper Yılmaz, Galatasaray'ı 1-0 öne geçirdi.",
+      "answer": 0,
+      "explanation": "Özet, üçüncü çeyrekte tarım sektörünün yüzde 19 büyüdüğünü belirtiyor.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/besiktas-galatasaray-derbisinin-kaderini-3-dakikada-degistirdi-ndidi-buyuk-maclardaki-hatalarina-bir-yenisini-ekledi-43396645"
+      "url": "https://www.hurriyet.com.tr/gundem/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi-43397918"
     },
     {
-      "question": "Beşiktaş'ın golünde skora dengeyi getiren oyuncu kimdi?",
+      "question": "Bakan Yumaklı'ya göre bu yıl bitkisel üretim ne kadar olacak?",
       "options": [
-        "Wilfred Ndidi",
-        "Barış Alper Yılmaz",
-        "Orkun Kökçü",
-        "Dusan Vlahovic"
+        "143 milyon tonun üzerinde",
+        "19 milyon tonun üzerinde",
+        "24 milyon tonun üzerinde",
+        "90 milyon tonun üzerinde"
       ],
-      "answer": 3,
-      "explanation": "Orkun Kökçü'nün pasında Dusan Vlahovic skora denge getirdi.",
+      "answer": 0,
+      "explanation": "Özet, bu yıl 143 milyon tonun üzerinde bitkisel üretimle rekor kırılacağını belirtiyor.",
       "source": "Hürriyet",
-      "url": "https://www.hurriyet.com.tr/sporarena/besiktas-galatasaray-derbisinin-kaderini-3-dakikada-degistirdi-ndidi-buyuk-maclardaki-hatalarina-bir-yenisini-ekledi-43396645"
+      "url": "https://www.hurriyet.com.tr/gundem/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi-43397918"
+    },
+    {
+      "question": "Kaçak botoks operasyonu kaç ilde düzenlendi?",
+      "options": [
+        "13 ilde",
+        "22 ilde",
+        "50 ilde",
+        "500 ilde"
+      ],
+      "answer": 0,
+      "explanation": "Özet, Ankara merkezli 13 ilde düzenlenen operasyonda 50 şüphelinin gözaltına alındığını belirtiyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452"
+    },
+    {
+      "question": "Operasyonda ne kadar vergi kaybının önüne geçildi?",
+      "options": [
+        "13 milyon lira",
+        "50 milyon lira",
+        "500 milyon lira",
+        "143 milyon lira"
+      ],
+      "answer": 2,
+      "explanation": "Özet, aramalarda çok sayıda ürün ele geçirilirken 500 milyon lira tutarında vergi kaybının önüne geçildiğini belirtiyor.",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452"
     }
   ]
 }

@@ -2,49 +2,49 @@
   "articles": [
     {
       "cat": "🏛️ Siyaset",
-      "source": "Anadolu Ajansı",
-      "summary": "Milli Savunma Bakanı Yaşar Güler, ABD Savunma Bakanı Pete Hegseth ile Pentagon'da görüştü. Karşılama töreninde iki ülkenin milli marşları çalındı, ardından basına kapalı görüşmeye geçildi. Güler, \"Türk-Amerikan savunma ilişkilerinde yeni bir sayfa açmak için tarihi bir fırsata sahibiz\" dedi. Türkiye'nin F-35 programına dönmesi ve 100 uçaklık siparişin yerine getirilmesi, en önemli stratejik hedefler arasında yer alıyor.",
-      "time": "1 Aralık 00:27",
-      "title": "Milli Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth ile Pentagon'da görüştü",
-      "url": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374",
-      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/01/thumbs_b_c_cb8896f90011a938020f89c774e419c4.jpg"
+      "source": "DW Türkçe",
+      "summary": "ABD Başkanı Donald Trump, Türkiye'nin F-35 savaş uçaklarını alabilmek için Rus yapımı S-400 hava savunma sistemlerinden kurtulmayı kabul ettiğini söyledi. Trump, Beyaz Saray'da Azerbaycan Cumhurbaşkanı İlham Aliyev'i ağırlarken 'F-35'leri vereceğiz' dedi. Milli Savunma Bakanı Yaşar Güler de Ankara'nın S-400'lerden vazgeçme kararını bir süre önce aldığını, sürecin çok olumlu ilerlediğini söyledi.",
+      "time": "1 Aralık 21:09",
+      "title": "Trump'tan F-35 açıklaması: Türkiye S-400'lerden kurtulmayı kabul etti",
+      "url": "https://www.dw.com/tr/trump-tan-f-35-açıklaması-türkiye-s-400-lerden-kurtulmayı-kabul-etti/a-80111159?maca=tur-rss-tur-all-1495-rdf"
     },
     {
       "cat": "🌧️ Hava/Afet",
       "source": "TRT Haber",
-      "summary": "Kırklareli'nin Kofçaz ve Vize ilçelerinde yoğun kar yağışı ve buzlanma riski nedeniyle 1 Aralık Salı günü tüm eğitim kurumlarında eğitime ara verildi. Engelli ve hamile kamu personeli de aynı gün idari izinli sayılacak. Sinop'un Gerze ilçesinde ise taşımalı eğitime bir gün ara verildi; 17 köydeki öğrenciler okula gitmeyecek.",
-      "time": "1 Aralık 01:45",
-      "title": "Kırklareli ve Sinop'un bazı ilçelerinde eğitime bir gün ara verildi",
-      "url": "https://www.trthaber.com/haber/turkiye/kirklareli-ve-sinopun-bazi-ilcelerinde-egitime-bir-gun-ara-verildi-964947.html",
-      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2142000/kar-tatili-cocuk-kar-yagisi-aa-2143254.jpg"
+      "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle Hakkari, Konya, Tekirdağ ve Kırklareli'nin bazı ilçelerinde 2 Aralık'ta eğitime ara verildi. Konya'da Beyşehir, Doğanhisar, Derebucak, Ilgın, Cihanbeyli ve Seydişehir'de okullar bir gün tatil edildi. Kırklareli'nin Vize ve Demirköy ilçeleri ile Hakkari'nin Yüksekova ilçesinde de eğitime ara verilirken, Tekirdağ'ın Saray ilçesinde taşımalı eğitime ara verildi.",
+      "time": "1 Aralık 23:46",
+      "title": "4 ilde eğitime kar engeli",
+      "url": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-965089.html",
+      "img": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg"
+    },
+    {
+      "cat": "🚨 Gündem",
+      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d29b/live/8b1b7550-4eac-11f1-92a2-156bc6ac560f.jpg",
+      "source": "BBC Türkçe",
+      "summary": "İstanbul Beşiktaş'taki Masquerade gece kulübünde 2 Nisan 2024'te çıkan ve 29 kişinin öldüğü yangınla ilgili davada savcılık mütalaasını açıkladı. Savcı, 4'ü tutuklu 22 sanıktan 5'i için 'olası kastla kasten öldürme' suçundan 28'er kez 20 ila 25 yıl hapis istedi. Yangında ölenler arasında 17 yaşındaki Efe Demir de vardı. Davanın 17. duruşması 2 Aralık Çarşamba günü görülecek.",
+      "time": "2 Aralık 01:16",
+      "title": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi",
+      "url": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "cat": "💹 Ekonomi",
-      "source": "DW Türkçe",
-      "summary": "Türkiye'nin de aralarında bulunduğu dokuz ülke, Lüksemburg'da dünyanın ilk küresel savunma bankasının kuruluş anlaşmasını imzaladı. Savunma, Güvenlik ve Dayanıklılık Bankası, savunma yatırımları için uygun fiyatlı finansman sağlamayı ve toplam 100 milyar avro toplamayı hedefliyor. Bankaya şu ana kadar yaklaşık 4 milyar avro başlangıç sermayesi taahhüt edildi.",
-      "time": "30 Kasım 20:59",
-      "title": "Türkiye dâhil 9 ülke dünyanın ilk savunma bankasını kuruyor",
-      "url": "https://www.dw.com/tr/türkiye-dâhil-9-ülke-dünyanın-ilk-savunma-bankasını-kuruyor/a-80100995?maca=tur-rss-tur-all-1495-rdf"
-    },
-    {
-      "cat": "🌍 Dünya",
-      "img": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
-      "source": "BBC Türkçe",
-      "summary": "Kuzey Kore'de eylül ayından bu yana başkent Pyongyang'ın yanı sıra Sariwon ve Wonsan gibi şehirlerde de bir düzineden fazla şık barbekü restoranı açıldı. Gözlemciler, bu açılışları büyüyen bir orta sınıfın ve Ukrayna savaşından ve siber suçlardan gelen yeni gelirlerle desteklenen bir ekonominin işareti olarak görüyor. Buna karşılık nüfusun yüzde 40'ından fazlası, yaklaşık 11 milyon kişi yetersiz besleniyor.",
-      "time": "1 Aralık 00:53",
-      "title": "Kuzey Kore'deki barbekü restoranı haberleri ülke ekonomisi için ne anlatıyor?",
-      "url": "https://www.bbc.com/turkce/articles/cmlydkewzk5ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "cat": "⚽ Spor",
-      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0dc315e4260a756c07952d.jpg",
+      "img": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0f24bce4260a756c079c44.jpg",
       "source": "Hürriyet",
-      "summary": "Süper Lig'in 13. haftasında Beşiktaş, sahasında Galatasaray'ı konuk etti. Karşılaşmanın 17. dakikasında Wilfred Ndidi'nin hatasını değerlendiren Barış Alper Yılmaz, Galatasaray'ı 1-0 öne geçirdi. Ndidi bir dakika sonra yakaladığı net fırsatı da değerlendiremedi. Beşiktaş'ın golünde asisti hazırlayan yine Ndidi oldu; Orkun Kökçü'nün pasında Dusan Vlahovic skora denge getirdi.",
-      "time": "30 Kasım 21:40",
-      "title": "Beşiktaş-Galatasaray derbisinde Ndidi'nin hatası kaderi değiştirdi",
-      "url": "https://www.hurriyet.com.tr/sporarena/besiktas-galatasaray-derbisinin-kaderini-3-dakikada-degistirdi-ndidi-buyuk-maclardaki-hatalarina-bir-yenisini-ekledi-43396645"
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Türkiye'nin çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladığını açıkladı. Üçüncü çeyrekte tarım sektörü yüzde 19 büyüdü. Yumaklı, geçen yıl zirai don ve kuraklık nedeniyle ciddi bir küçülme yaşandığını, bu yıl 143 milyon tonun üzerinde bitkisel üretimle rekor kırılacağını ve tarımsal hasılanın 90 milyar doların üzerine çıkacağını söyledi.",
+      "time": "1 Aralık 22:49",
+      "title": "Tarım ve Orman Bakanı Yumaklı: Ülkemiz, çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladı",
+      "url": "https://www.hurriyet.com.tr/gundem/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi-43397918"
+    },
+    {
+      "cat": "🚨 Gündem",
+      "source": "Anadolu Ajansı",
+      "summary": "İçişleri Bakanlığı, Ankara merkezli 13 ilde düzenlenen kaçak botoks, ilaç ve tıbbi cihaz operasyonunda 50 şüphelinin gözaltına alındığını bildirdi. Ürünlerin yasa dışı yollarla ülkeye getirildiği ve merdiven altı güzellik merkezleri üzerinden piyasaya sürüldüğü belirlendi. Aramalarda çok sayıda botoks ve türevi ilaç ile tıbbi cihaz ele geçirilirken, 500 milyon lira tutarında vergi kaybının önüne geçildi.",
+      "time": "1 Aralık 20:21",
+      "title": "İçişleri Bakanlığından Ankara merkezli 'kaçak botoks ürünü' operasyonuna ilişkin açıklama",
+      "url": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-ankara-merkezli-kacak-botoks-urunu-operasyonuna-iliskin-aciklama/4144452",
+      "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/01/thumbs_b_c_988d226523759a7298f6508624caa641.jpg"
     }
   ],
-  "date": "2026-12-01",
-  "updated": "2026-12-01 02:47 TSİ"
+  "date": "2026-12-02",
+  "updated": "2026-12-02 02:43 TSİ"
 }
