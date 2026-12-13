@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>可弥くんの調べ学習サポート｜海のゴミ問題</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --ocean-bg: #eef9ff;
+    }
+
+    body {
+      font-family: "Hiragino Maru Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      background-color: var(--ocean-bg);
+      background-image:
+        radial-gradient(circle at 10% 15%, rgba(56, 189, 248, 0.14) 0%, transparent 35%),
+        radial-gradient(circle at 90% 10%, rgba(253, 224, 71, 0.16) 0%, transparent 30%),
+        radial-gradient(circle at 50% 92%, rgba(45, 212, 191, 0.12) 0%, transparent 40%);
+      color: #1e293b;
+      line-height: 1.85;
+    }
+
+    /* Furigana styling & smooth toggle */
+    ruby {
+      ruby-position: over;
+      ruby-align: center;
+    }
+    rt {
+      font-size: 0.62em;
+      font-weight: 600;
+      color: #0369a1;
+      letter-spacing: 0.02em;
+      transition: opacity 0.2s ease;
+    }
+    body.hide-furigana rt {
+      display: none;
+    }
+
+    /* Kanji practice grid box */
+    .kanji-grid {
+      background-image:
+        linear-gradient(to right, transparent 49.5%, #cbd5e1 49.5%, #cbd5e1 50.5%, transparent 50.5%),
+        linear-gradient(to bottom, transparent 49.5%, #cbd5e1 49.5%, #cbd5e1 50.5%, transparent 50.5%);
+      background-size: 100% 100%;
+    }
+
+    /* Vertical & horizontal writing modes for worksheet preview */
+    .vertical-text {
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      line-height: 1.85;
+      letter-spacing: 0.05em;
+    }
+    .horizontal-text {
+      writing-mode: horizontal-tb;
+      line-height: 1.8;
+    }
+
+    /* Gentle float for Kame-kun */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .float-slow {
+      animation: gentleFloat 3.2s ease-in-out infinite;
+    }
+
+    /* Print styles */
+    @media print {
+      body {
+        background: #ffffff !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      #print-worksheet-area {
+        box-shadow: none !important;
+        border: 2px solid #2c456b !important;
+        margin: 0 !important;
+        padding: 12px !important;
+        width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="no-print sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b-2 border-sky-200 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Title & Mini Turtle -->
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-sky-400 to-teal-400 flex items-center justify-center shadow-md shrink-0">
+          <svg viewBox="0 0 64 64" class="w-8 h-8" aria-hidden="true">
+            <ellipse cx="32" cy="34" rx="18" ry="15" fill="#10b981" stroke="#065f46" stroke-width="2.5"/>
+            <path d="M22 25 L32 20 L42 25 L40 38 L32 43 L24 38 Z" fill="#34d399" stroke="#065f46" stroke-width="2"/>
+            <circle cx="32" cy="14" r="7" fill="#6ee7b7" stroke="#065f46" stroke-width="2"/>
+            <circle cx="29.5" cy="12.5" r="1.4" fill="#064e3b"/>
+            <circle cx="34.5" cy="12.5" r="1.4" fill="#064e3b"/>
+            <ellipse cx="14" cy="27" rx="6" ry="3.5" transform="rotate(-25 14 27)" fill="#6ee7b7" stroke="#065f46" stroke-width="2"/>
+            <ellipse cx="50" cy="27" rx="6" ry="3.5" transform="rotate(25 50 27)" fill="#6ee7b7" stroke="#065f46" stroke-width="2"/>
+            <ellipse cx="17" cy="44" rx="5" ry="3" transform="rotate(30 17 44)" fill="#6ee7b7" stroke="#065f46" stroke-width="2"/>
+            <ellipse cx="47" cy="44" rx="5" ry="3" transform="rotate(-30 47 44)" fill="#6ee7b7" stroke="#065f46" stroke-width="2"/>
+          </svg>
+        </div>
+        <div>
+          <p class="text-xs font-bold text-sky-600">
+            <ruby>可弥<rt>かや</rt></ruby>くんの <ruby>調<rt>しら</rt></ruby>べ<ruby>学習<rt>がくしゅう</rt></ruby>サポート
+          </p>
+          <h1 class="text-base sm:text-lg font-extrabold text-slate-800 leading-tight">
+            「<ruby>海<rt>うみ</rt></ruby>のゴミ<ruby>問題<rt>もんだい</rt></ruby>」をまとめよう！
+          </h1>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <span id="save-status" class="hidden sm:inline-flex items-center gap-1 text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full transition-opacity duration-300 opacity-80">
+          ✓ ほぞんしました
+        </span>
+
+        <button
+          id="furigana-toggle"
+          type="button"
+          onclick="toggleFurigana()"
+          class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold border-2 transition-all shadow-sm bg-sky-500 text-white border-sky-600 hover:bg-sky-600 active:scale-95"
+          aria-pressed="true"
+        >
+          ふりがな：ON
+        </button>
+
+        <button
+          type="button"
+          onclick="openResetModal()"
+          class="px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold border-2 border-slate-200 bg-white text-slate-600 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200 transition-all active:scale-95"
+        >
+          やり<ruby>直<rt>なお</rt></ruby>す
+        </button>
+      </div>
+    </div>
+
+    <!-- 4-Step Tabs -->
+    <div class="max-w-5xl mx-auto px-4 pb-3">
+      <div class="grid grid-cols-4 gap-1.5 sm:gap-3" role="tablist">
+        <button type="button" id="tab-1" onclick="goToStep(1)" class="step-tab flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 px-2 rounded-2xl border-2 text-xs sm:text-sm font-bold transition-all">
+          <span class="w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0 step-badge">1</span>
+          <span class="text-center leading-tight">はじめ</span>
+        </button>
+        <button type="button" id="tab-2" onclick="goToStep(2)" class="step-tab flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 px-2 rounded-2xl border-2 text-xs sm:text-sm font-bold transition-all">
+          <span class="w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0 step-badge">2</span>
+          <span class="text-center leading-tight"><ruby>中<rt>なか</rt></ruby>（<ruby>資料<rt>しりょう</rt></ruby>）</span>
+        </button>
+        <button type="button" id="tab-3" onclick="goToStep(3)" class="step-tab flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 px-2 rounded-2xl border-2 text-xs sm:text-sm font-bold transition-all">
+          <span class="w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0 step-badge">3</span>
+          <span class="text-center leading-tight"><ruby>終<rt>お</rt></ruby>わり・<ruby>参考<rt>さんこう</rt></ruby></span>
+        </button>
+        <button type="button" id="tab-4" onclick="goToStep(4)" class="step-tab flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 px-2 rounded-2xl border-2 text-xs sm:text-sm font-bold transition-all">
+          <span class="w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0 step-badge">4</span>
+          <span class="text-center leading-tight"><ruby>完成<rt>かんせい</rt></ruby>イメージ</span>
+        </button>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="mt-2 h-2 w-full bg-sky-100 rounded-full overflow-hidden">
+        <div id="progress-bar" class="h-full bg-gradient-to-r from-sky-400 via-teal-400 to-emerald-400 rounded-full transition-all duration-300" style="width: 25%;"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
+
+    <!-- ==================== STEP 1: はじめ（もうできたよ！） ==================== -->
+    <section id="step-1" class="step-section space-y-6">
+      <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-sky-200 flex flex-col sm:flex-row items-center gap-4">
+        <div class="shrink-0 float-slow" id="kame-step1"></div>
+        <div class="space-y-1 text-center sm:text-left">
+          <span class="inline-block bg-amber-100 text-amber-800 text-xs font-extrabold px-3 py-0.5 rounded-full">
+            ステップ 1 ／ 4（もうできたよ！）
+          </span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-800">
+            「はじめ」をふりかえろう！
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            こんにちは、<ruby>可弥<rt>かや</rt></ruby>くん！ぼくは<ruby>海<rt>うみ</rt></ruby>のカメくんだよ。
+            ワークシートの「はじめ」はもうバッチリ書けているね！カメのおなかのプラスチックゴミの話から始めるのは、読む人が「えっ！？」と引きこまれる、すごくいいきっかけだよ。
+          </p>
+        </div>
+      </div>
+
+      <!-- Kaya's Completed Intro -->
+      <div class="bg-amber-50 rounded-3xl p-5 sm:p-7 border-2 border-amber-300 shadow-sm space-y-4">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <span class="bg-amber-300 text-amber-950 font-extrabold px-4 py-1 rounded-full text-sm">
+            ワークシート右らん「はじめ」
+          </span>
+          <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">
+            ✓ もう書けているよ！
+          </span>
+        </div>
+
+        <div class="bg-white/95 rounded-2xl p-5 border border-amber-200 space-y-3 text-base sm:text-lg leading-relaxed text-slate-800">
+          <p class="font-bold">
+            わたしは、<span class="bg-amber-100 px-2 py-0.5 rounded-lg border-b-2 border-amber-400"><ruby>海<rt>うみ</rt></ruby>のゴミ<ruby>問題<rt>もんだい</rt></ruby></span>を<ruby>調<rt>しら</rt></ruby>べました。
+          </p>
+          <p>
+            <ruby>調<rt>しら</rt></ruby>べたきっかけや<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>科学者<rt>かがくしゃ</rt></ruby>がしんだカメのおなかを<ruby>調<rt>しら</rt></ruby>べてみたところ、プラスチックゴミがたくさんあったことを<ruby>聞<rt>き</rt></ruby>いたからです。
+          </p>
+        </div>
+      </div>
+
+      <!-- Kanji Check & Self Check -->
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border-2 border-sky-200 shadow-sm space-y-5">
+        <h3 class="text-lg font-extrabold text-slate-800 flex items-center gap-2">
+          <span class="w-8 h-8 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center">✏️</span>
+          じぶんでチェックしてから ステップ2へすすもう！
+        </h3>
+
+        <!-- Kanji Reference Grid for 科学者 -->
+        <div class="bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200">
+          <p class="text-xs sm:text-sm font-bold text-slate-700 mb-3">
+            「<ruby>科学者<rt>かがくしゃ</rt></ruby>」の<ruby>漢字<rt>かんじ</rt></ruby>を、マス目のお<ruby>手本<rt>てほん</rt></ruby>と見くらべてみよう！
+          </p>
+          <div class="grid grid-cols-3 gap-3 sm:gap-5 max-w-md mx-auto">
+            <div class="flex flex-col items-center">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 bg-white border-2 border-sky-300 rounded-2xl kanji-grid flex items-center justify-center text-5xl sm:text-6xl font-bold text-slate-800 shadow-sm">
+                科
+              </div>
+              <span class="mt-1.5 text-xs font-bold text-sky-700">か</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 bg-white border-2 border-amber-400 rounded-2xl kanji-grid flex items-center justify-center text-5xl sm:text-6xl font-bold text-slate-800 shadow-sm ring-4 ring-amber-100">
+                学
+              </div>
+              <span class="mt-1.5 text-xs font-bold text-amber-700">がく（上の3つの点）</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <div class="w-20 h-20 sm:w-24 sm:h-24 bg-white border-2 border-sky-300 rounded-2xl kanji-grid flex items-center justify-center text-5xl sm:text-6xl font-bold text-slate-800 shadow-sm">
+                者
+              </div>
+              <span class="mt-1.5 text-xs font-bold text-sky-700">しゃ</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2-item Self Check -->
+        <div class="space-y-3">
+          <label class="flex items-start gap-3 p-4 rounded-2xl bg-sky-50/70 border border-sky-200 cursor-pointer hover:bg-sky-50 transition-colors">
+            <input type="checkbox" id="check-step1-1" onchange="saveState()" class="mt-1 w-5 h-5 accent-sky-500 rounded cursor-pointer shrink-0" />
+            <span class="text-sm sm:text-base font-medium text-slate-700">
+              チェック1：テーマ（<ruby>海<rt>うみ</rt></ruby>のゴミ<ruby>問題<rt>もんだい</rt></ruby>）と、カメのおなかの話がしっかりつながっているね！
+            </span>
+          </label>
+          <label class="flex items-start gap-3 p-4 rounded-2xl bg-sky-50/70 border border-sky-200 cursor-pointer hover:bg-sky-50 transition-colors">
+            <input type="checkbox" id="check-step1-2" onchange="saveState()" class="mt-1 w-5 h-5 accent-sky-500 rounded cursor-pointer shrink-0" />
+            <span class="text-sm sm:text-base font-medium text-slate-700">
+              チェック2：「<ruby>科学者<rt>かがくしゃ</rt></ruby>」の字もていねいに<ruby>確認<rt>かくにん</rt></ruby>したよ！
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <button
+          type="button"
+          onclick="goToStep(2)"
+          class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-sky-500 to-teal-500 text-white font-extrabold text-base shadow-md hover:from-sky-600 hover:to-teal-600 active:scale-95 transition-all flex items-center gap-2"
+        >
+          <span>つぎへ：ステップ2「<ruby>中<rt>なか</rt></ruby>（<ruby>資料<rt>しりょう</rt></ruby>）」へ</span>
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== STEP 2: 中（資料からわかること） ==================== -->
+    <section id="step-2" class="step-section hidden space-y-6">
+      <!-- Mascot Banner -->
+      <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-emerald-200 flex flex-col sm:flex-row items-center gap-4">
+        <div class="shrink-0 float-slow" id="kame-step2"></div>
+        <div class="space-y-1 text-center sm:text-left">
+          <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-0.5 rounded-full">
+            ステップ 2 ／ 4
+          </span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-800">
+            「<ruby>中<rt>なか</rt></ruby>（<ruby>資料<rt>しりょう</rt></ruby>からわかること）」を<ruby>考<rt>かんが</rt></ruby>えよう！
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            えらんだWWFジャパンのページを使って、<ruby>統計資料<rt>とうけいしりょう</rt></ruby>1と2をまとめよう！まずは、すごくインパクトのある「ジェット機5万機分」の<ruby>資料<rt>しりょう</rt></ruby>1から見ていくよ。
+          </p>
+        </div>
+      </div>
+
+      <!-- Exact Source Webpage Banner -->
+      <div class="bg-sky-900 text-white rounded-3xl p-4 sm:p-5 shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <div class="space-y-1">
+          <p class="text-xs font-bold text-sky-300">🐼 つかうページ（<ruby>先生<rt>せんせい</rt></ruby>に送るURL）</p>
+          <p class="font-extrabold text-base sm:text-lg">
+            WWFジャパン「<ruby>海洋<rt>かいよう</rt></ruby>プラスチック<ruby>問題<rt>もんだい</rt></ruby>について」
+          </p>
+          <a
+            href="https://www.wwf.or.jp/activities/basicinfo/3776.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block text-xs sm:text-sm text-sky-200 underline break-all hover:text-white"
+          >
+            https://www.wwf.or.jp/activities/basicinfo/3776.html ↗
+          </a>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a
+            href="https://www.wwf.or.jp/activities/basicinfo/3776.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3.5 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-white text-xs sm:text-sm font-extrabold transition-all active:scale-95"
+          >
+            ページをひらく
+          </a>
+          <button
+            type="button"
+            onclick="copyWwfUrl()"
+            class="px-3.5 py-2 rounded-xl bg-white text-sky-900 hover:bg-sky-100 text-xs sm:text-sm font-extrabold transition-all active:scale-95"
+          >
+            📋 URLをコピー
+          </button>
+        </div>
+      </div>
+
+      <!-- ==================== 統計資料1（えらんだ資料！） ==================== -->
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border-2 border-emerald-300 shadow-sm space-y-5">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <div class="flex items-center gap-2">
+            <span class="bg-emerald-600 text-white text-xs sm:text-sm font-extrabold px-3.5 py-1 rounded-full">
+              <ruby>統計資料<rt>とうけいしりょう</rt></ruby> 1（えらんだ<ruby>資料<rt>しりょう</rt></ruby>！）
+            </span>
+            <h3 class="text-lg font-extrabold text-slate-800">
+              1<ruby>年間<rt>ねんかん</rt></ruby>に<ruby>海<rt>うみ</rt></ruby>へ流れこむプラスチックゴミの重さ
+            </h3>
+          </div>
+        </div>
+
+        <!-- Faithful Custom SVG Recreation of WWF Graphic -->
+        <div class="bg-slate-50 rounded-2xl p-4 sm:p-6 border-2 border-slate-200">
+          <svg viewBox="0 0 680 310" class="w-full max-w-2xl mx-auto h-auto" role="img" aria-label="1年間に800万トンのプラスチックゴミは、ジェット機5万機分とほぼ同じ">
+            <!-- LEFT: Weighing Scale + Plastic Trash Silhouettes -->
+            <g transform="translate(25, 10)">
+              <!-- Piled plastic bottles / containers silhouettes -->
+              <g fill="#64748b" opacity="0.88">
+                <rect x="62" y="16" width="24" height="46" rx="6" transform="rotate(-18 74 39)"/>
+                <rect x="70" y="10" width="10" height="8" rx="2" transform="rotate(-18 74 39)"/>
+                <rect x="108" y="14" width="26" height="48" rx="7" transform="rotate(24 121 38)"/>
+                <rect x="116" y="7" width="10" height="8" rx="2" transform="rotate(24 121 38)"/>
+                <ellipse cx="95" cy="48" rx="18" ry="24" fill="#94a3b8"/>
+                <rect x="38" y="48" width="22" height="50" rx="5" transform="rotate(-32 49 73)" fill="#475569"/>
+                <rect x="135" y="44" width="22" height="46" rx="5" transform="rotate(35 146 67)" fill="#475569"/>
+                <rect x="68" y="64" width="32" height="44" rx="8" transform="rotate(10 84 86)" fill="#64748b"/>
+                <rect x="104" y="68" width="28" height="42" rx="7" transform="rotate(-14 118 89)" fill="#94a3b8"/>
+                <rect x="46" y="92" width="46" height="20" rx="6" transform="rotate(8 69 102)" fill="#475569"/>
+                <rect x="96" y="94" width="48" height="20" rx="6" transform="rotate(-10 120 104)" fill="#64748b"/>
+                <circle cx="76" cy="116" r="11" fill="#94a3b8"/>
+                <circle cx="118" cy="116" r="11" fill="#475569"/>
+              </g>
+              <!-- Scale Pan -->
+              <path d="M35 128 Q35 138 48 138 L142 138 Q155 138 155 128" fill="none" stroke="#1e3a8a" stroke-width="5" stroke-linecap="round"/>
+              <line x1="95" y1="138" x2="95" y2="150" stroke="#1e3a8a" stroke-width="6"/>
+              <!-- Scale Dial -->
+              <circle cx="95" cy="192" r="44" fill="#ffffff" stroke="#1e3a8a" stroke-width="6"/>
+              <circle cx="95" cy="192" r="35" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4 5"/>
+              <!-- Needle -->
+              <line x1="95" y1="192" x2="80" y2="220" stroke="#1e3a8a" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="95" cy="192" r="5" fill="#1e3a8a"/>
+              <!-- Scale Base -->
+              <path d="M62 236 L128 236 L136 248 L54 248 Z" fill="#1e3a8a"/>
+              <!-- Labels -->
+              <text x="95" y="274" text-anchor="middle" font-size="22" font-weight="900" fill="#0f172a">8,000,000 t /年</text>
+              <rect x="18" y="282" width="154" height="22" rx="11" fill="#dbeafe"/>
+              <text x="95" y="297" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1d4ed8">1年間に 800万トン</text>
+            </g>
+
+            <!-- CENTER: ≒ Symbol -->
+            <g transform="translate(275, 118)">
+              <rect x="12" y="2" width="12" height="12" rx="2" fill="#1e3a8a"/>
+              <rect x="0" y="22" width="66" height="10" rx="3" fill="#1e3a8a"/>
+              <rect x="0" y="42" width="66" height="10" rx="3" fill="#1e3a8a"/>
+              <rect x="42" y="60" width="12" height="12" rx="2" fill="#1e3a8a"/>
+              <text x="33" y="96" text-anchor="middle" font-size="13" font-weight="800" fill="#475569">ほぼ同じ</text>
+            </g>
+
+            <!-- RIGHT: Stack of Blue Jet Airplanes -->
+            <g transform="translate(385, 12)">
+              <!-- Back-to-front perspective stack of jets -->
+              <!-- Jet 6 (smallest, far) -->
+              <g transform="translate(95, 10) scale(0.38)" opacity="0.35">
+                <path d="M120 8 L128 42 L230 62 L230 74 L132 66 L132 82 L108 82 L108 66 L10 74 L10 62 L112 42 Z" fill="#1e40af"/>
+              </g>
+              <!-- Jet 5 -->
+              <g transform="translate(80, 30) scale(0.5)" opacity="0.5">
+                <path d="M120 8 L128 42 L230 62 L230 74 L132 66 L132 82 L108 82 L108 66 L10 74 L10 62 L112 42 Z" fill="#1e40af"/>
+                <circle cx="72" cy="74" r="8" fill="#1e3a8a"/>
+                <circle cx="168" cy="74" r="8" fill="#1e3a8a"/>
+              </g>
+              <!-- Jet 4 -->
+              <g transform="translate(62, 54) scale(0.64)" opacity="0.65">
+                <path d="M120 8 L128 42 L230 62 L230 74 L132 66 L132 82 L108 82 L108 66 L10 74 L10 62 L112 42 Z" fill="#1e40af"/>
+                <circle cx="72" cy="74" r="8" fill="#1e3a8a"/>
+                <circle cx="168" cy="74" r="8" fill="#1e3a8a"/>
+              </g>
+              <!-- Jet 3 -->
+              <g transform="translate(42, 84) scale(0.78)" opacity="0.8">
+                <path d="M120 8 L128 42 L230 62 L230 74 L132 66 L132 82 L108 82 L108 66 L10 74 L10 62 L112 42 Z" fill="#1e40af"/>
+                <circle cx="72" cy="74" r="8" fill="#1e3a8a"/>
+                <circle cx="168" cy="74" r="8" fill="#1e3a8a"/>
+              </g>
+              <!-- Jet 2 -->
+              <g transform="translate(22, 118) scale(0.9)" opacity="0.9">
+                <path d="M120 8 L128 42 L230 62 L230 74 L132 66 L132 82 L108 82 L108 66 L10 74 L10 62 L112 42 Z" fill="#1e3a8a"/>
+                <circle cx="72" cy="74" r="9" fill="#1e3a8a"/>
+                <circle cx="168" cy="74" r="9" fill="#1e3a8a"/>
+              </g>
+              <!-- Jet 1 (front, clearest) -->
+              <g transform="translate(4, 154) scale(1.0)">
+                <!-- Tail fin -->
+                <path d="M114 4 L126 4 L132 42 L108 42 Z" fill="#1e3a8a"/>
+                <!-- Wings -->
+                <path d="M8 62 L110 44 L130 44 L232 62 L232 72 L130 68 L110 68 L8 72 Z" fill="#1e3a8a"/>
+                <!-- Fuselage -->
+                <ellipse cx="120" cy="56" rx="22" ry="26" fill="#1e3a8a"/>
+                <!-- Cockpit windows -->
+                <path d="M106 46 L118 46 L118 53 L105 53 Z" fill="#ffffff"/>
+                <path d="M122 46 L134 46 L135 53 L122 53 Z" fill="#ffffff"/>
+                <!-- Engines -->
+                <circle cx="68" cy="74" r="10" fill="#1e3a8a"/>
+                <circle cx="68" cy="74" r="5" fill="#ffffff"/>
+                <circle cx="172" cy="74" r="10" fill="#1e3a8a"/>
+                <circle cx="172" cy="74" r="5" fill="#ffffff"/>
+              </g>
+
+              <!-- Labels -->
+              <text x="124" y="272" text-anchor="middle" font-size="22" font-weight="900" fill="#0f172a">×50,000機</text>
+              <rect x="44" y="280" width="160" height="22" rx="11" fill="#dbeafe"/>
+              <text x="124" y="295" text-anchor="middle" font-size="12.5" font-weight="800" fill="#1d4ed8">ジェット機 5万機分</text>
+            </g>
+          </svg>
+
+          <!-- Original Caption -->
+          <p class="mt-4 text-center text-sm sm:text-base font-bold text-slate-700 bg-white rounded-xl p-3 border border-slate-200">
+            「<ruby>海洋<rt>かいよう</rt></ruby>に<ruby>流入<rt>りゅうにゅう</rt></ruby>する<ruby>海洋<rt>かいよう</rt></ruby>プラスチックの<ruby>年間推定量<rt>ねんかんすいていりょう</rt></ruby>は重さにして、<ruby>最低<rt>さいてい</rt></ruby>でもジェット<ruby>機<rt>き</rt></ruby>5万<ruby>機分<rt>きぶん</rt></ruby>に<ruby>相当<rt>そうとう</rt></ruby>します。」
+          </p>
+        </div>
+
+        <!-- Collapsible Dictionary Box -->
+        <div class="bg-sky-50 rounded-2xl border-2 border-sky-200 overflow-hidden">
+          <button
+            type="button"
+            onclick="toggleElement('dict-box')"
+            class="w-full px-4 py-3 flex items-center justify-between text-left font-extrabold text-sky-900 text-sm sm:text-base hover:bg-sky-100/70 transition-colors"
+          >
+            <span>📖 むずかしい<ruby>言葉<rt>ことば</rt></ruby>を やさしく見る</span>
+            <span class="text-xs bg-sky-200 text-sky-900 px-2.5 py-1 rounded-full">ひらく / とじる</span>
+          </button>
+          <div id="dict-box" class="hidden px-4 pb-4 pt-1 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+            <div class="bg-white rounded-xl p-3 border border-sky-100">
+              <span class="font-extrabold text-sky-800"><ruby>海洋<rt>かいよう</rt></ruby></span> ＝ <ruby>海<rt>うみ</rt></ruby>のこと
+            </div>
+            <div class="bg-white rounded-xl p-3 border border-sky-100">
+              <span class="font-extrabold text-sky-800"><ruby>流入<rt>りゅうにゅう</rt></ruby></span> ＝ 流れこむこと
+            </div>
+            <div class="bg-white rounded-xl p-3 border border-sky-100">
+              <span class="font-extrabold text-sky-800"><ruby>年間推定量<rt>ねんかんすいていりょう</rt></ruby></span> ＝ 1<ruby>年間<rt>ねんかん</rt></ruby>に出る量の<ruby>予想<rt>よそう</rt></ruby>
+            </div>
+            <div class="bg-white rounded-xl p-3 border border-sky-100">
+              <span class="font-extrabold text-sky-800"><ruby>相当<rt>そうとう</rt></ruby></span> ＝ だいたい同じくらい
+            </div>
+          </div>
+        </div>
+
+        <!-- Thinking Prompts from Kame-kun -->
+        <div class="bg-teal-50/70 rounded-2xl p-4 border-2 border-teal-200 space-y-2">
+          <p class="font-extrabold text-teal-900 text-sm sm:text-base">🐢 カメくんからの<ruby>質問<rt>しつもん</rt></ruby>（<ruby>自分<rt>じぶん</rt></ruby>で考えてみよう！）</p>
+          <ul class="list-disc pl-5 text-sm text-teal-950 space-y-1">
+            <li><strong>Q1：</strong>このグラフを見て、いちばんびっくりした<ruby>数字<rt>すうじ</rt></ruby>はどれ？</li>
+            <li><strong>Q2：</strong>ジェット<ruby>機<rt>き</rt></ruby>5万<ruby>機分<rt>きぶん</rt></ruby>ものゴミが「<ruby>毎年<rt>まいとし</rt></ruby>」<ruby>海<rt>うみ</rt></ruby>に流れこむと、カメや<ruby>魚<rt>さかな</rt></ruby>はどうなると思う？</li>
+          </ul>
+        </div>
+
+        <!-- Data 1 Summary Textarea -->
+        <div class="space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <label for="data1-summary" class="font-extrabold text-slate-800 text-sm sm:text-base">
+              ✏️ <ruby>統計資料<rt>とうけいしりょう</rt></ruby>1からわかったことを、<ruby>自分<rt>じぶん</rt></ruby>のことばで書こう！
+            </label>
+            <button
+              type="button"
+              onclick="toggleElement('hint-data1')"
+              class="text-xs font-bold px-3 py-1.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300 hover:bg-amber-200 transition-colors"
+            >
+              💡 書き出しのヒント
+            </button>
+          </div>
+          <div id="hint-data1" class="hidden bg-amber-50 border border-amber-200 rounded-2xl p-3.5 text-xs sm:text-sm text-amber-950 space-y-1">
+            <p class="font-bold">🐢 こんなふうに書き始めてみよう：</p>
+            <ul class="list-disc pl-5 space-y-1">
+              <li>「<ruby>資料<rt>しりょう</rt></ruby>1を見ると、1<ruby>年間<rt>ねんかん</rt></ruby>に〇〇ものプラスチックゴミが…」</li>
+              <li>「わたしがおどろいたのは、〇〇と同じくらいの重さだということです。」</li>
+            </ul>
+          </div>
+          <textarea
+            id="data1-summary"
+            rows="3"
+            oninput="saveState()"
+            placeholder="ここに統計資料1からわかったことを書いてみよう…"
+            class="w-full rounded-2xl border-2 border-emerald-200 p-3.5 text-base focus:outline-none focus:border-emerald-500 bg-emerald-50/20"
+          ></textarea>
+        </div>
+      </div>
+
+      <!-- ==================== 統計資料2（WWFのページから もう1つ えらぼう！） ==================== -->
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border-2 border-sky-300 shadow-sm space-y-5">
+        <div class="space-y-1">
+          <span class="bg-sky-600 text-white text-xs sm:text-sm font-extrabold px-3.5 py-1 rounded-full">
+            <ruby>統計資料<rt>とうけいしりょう</rt></ruby> 2（もう1つ えらぼう！）
+          </span>
+          <h3 class="text-lg font-extrabold text-slate-800 pt-1">
+            WWFジャパンのページから、カメの話とつながる<ruby>資料<rt>しりょう</rt></ruby>をもう1つさがそう！
+          </h3>
+          <p class="text-sm text-slate-600">
+            下の「さがすヒントカード」をタップすると、WWFのページでどんなところを見ればいいか分かるよ。
+          </p>
+        </div>
+
+        <!-- 3 Clickable Search Hint Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <button
+            type="button"
+            onclick="selectSearchHint(1, '海の生き物へのえいきょう', 'WWFのページの中で、ウミガメ・魚・海鳥など「生きもの」がどれくらい困っているか書かれているグラフや数字をさがしてみよう！')"
+            id="search-hint-1"
+            class="search-hint-card text-left p-4 rounded-2xl border-2 border-sky-200 bg-sky-50/50 hover:bg-sky-50 transition-all space-y-1"
+          >
+            <div class="text-2xl">🐢</div>
+            <p class="font-extrabold text-sm text-sky-900"><ruby>海<rt>うみ</rt></ruby>の生き物へのえいきょう</p>
+            <p class="text-xs text-slate-600">カメ・<ruby>魚<rt>さかな</rt></ruby>・<ruby>海鳥<rt>うみどり</rt></ruby>などがどれくらい困っているか</p>
+          </button>
+
+          <button
+            type="button"
+            onclick="selectSearchHint(2, 'このままだと未来はどうなる？', 'WWFのページの中で、「2050年」の海がどうなると予想されているか書かれているグラフや数字をさがしてみよう！')"
+            id="search-hint-2"
+            class="search-hint-card text-left p-4 rounded-2xl border-2 border-sky-200 bg-sky-50/50 hover:bg-sky-50 transition-all space-y-1"
+          >
+            <div class="text-2xl">🌍</div>
+            <p class="font-extrabold text-sm text-sky-900">このままだと<ruby>未来<rt>みらい</rt></ruby>はどうなる？</p>
+            <p class="text-xs text-slate-600">2050年の<ruby>海<rt>うみ</rt></ruby>はどうなると<ruby>予想<rt>よそう</rt></ruby>されているか</p>
+          </button>
+
+          <button
+            type="button"
+            onclick="selectSearchHint(3, '日本や世界のプラスチックごみ', 'WWFのページの中で、日本や世界でどれくらいプラスチックを使っていて、どこからゴミが来ているか書かれているグラフをさがしてみよう！')"
+            id="search-hint-3"
+            class="search-hint-card text-left p-4 rounded-2xl border-2 border-sky-200 bg-sky-50/50 hover:bg-sky-50 transition-all space-y-1"
+          >
+            <div class="text-2xl">📊</div>
+            <p class="font-extrabold text-sm text-sky-900"><ruby>日本<rt>にほん</rt></ruby>や<ruby>世界<rt>せかい</rt></ruby>のプラスチックごみ</p>
+            <p class="text-xs text-slate-600">どれくらい使って、どこから来ているか</p>
+          </button>
+        </div>
+
+        <!-- Kame-kun Search Guidance Bubble -->
+        <div id="search-hint-bubble" class="hidden bg-teal-50 border-2 border-teal-200 rounded-2xl p-3.5 text-sm text-teal-900 font-bold flex items-start gap-2.5">
+          <span class="text-xl shrink-0">🐢</span>
+          <p id="search-hint-bubble-text"></p>
+        </div>
+
+        <!-- Data 2 Input Fields -->
+        <div class="space-y-4">
+          <div class="space-y-1.5">
+            <label for="data2-title" class="block font-extrabold text-slate-800 text-sm sm:text-base">
+              📝 <ruby>資料<rt>しりょう</rt></ruby>2のタイトル・見つけた<ruby>数字<rt>すうじ</rt></ruby>
+            </label>
+            <input
+              type="text"
+              id="data2-title"
+              oninput="saveState()"
+              placeholder="例：グラフの名前や、ページで見つけた大事な数字をメモしよう"
+              class="w-full rounded-2xl border-2 border-sky-200 px-3.5 py-2.5 text-base focus:outline-none focus:border-sky-500 bg-sky-50/20"
+            />
+          </div>
+
+          <div class="space-y-2">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <label for="data2-summary" class="font-extrabold text-slate-800 text-sm sm:text-base">
+                ✏️ <ruby>統計資料<rt>とうけいしりょう</rt></ruby>2からわかったこと
+              </label>
+              <button
+                type="button"
+                onclick="toggleElement('hint-data2')"
+                class="text-xs font-bold px-3 py-1.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300 hover:bg-amber-200 transition-colors"
+              >
+                💡 書き出しのヒント
+              </button>
+            </div>
+            <div id="hint-data2" class="hidden bg-amber-50 border border-amber-200 rounded-2xl p-3.5 text-xs sm:text-sm text-amber-950 space-y-1">
+              <p class="font-bold">🐢 こんなふうに書き始めてみよう：</p>
+              <ul class="list-disc pl-5 space-y-1">
+                <li>「<ruby>資料<rt>しりょう</rt></ruby>2を見ると、〇〇ということがわかりました。」</li>
+                <li>「このままでは〇〇になってしまうと<ruby>予想<rt>よそう</rt></ruby>されています。」</li>
+              </ul>
+            </div>
+            <textarea
+              id="data2-summary"
+              rows="3"
+              oninput="saveState()"
+              placeholder="見つけたグラフや数字から分かったことを、自分のことばで書こう…"
+              class="w-full rounded-2xl border-2 border-sky-200 p-3.5 text-base focus:outline-none focus:border-sky-500 bg-sky-50/20"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- Teacher Send Checklist -->
+        <div class="bg-amber-50/80 rounded-2xl p-4 border-2 border-amber-200 space-y-2">
+          <p class="font-extrabold text-amber-900 text-sm">📮 <ruby>先生<rt>せんせい</rt></ruby>に送るチェックリスト</p>
+          <label class="flex items-center gap-2.5 text-sm text-slate-700 cursor-pointer">
+            <input type="checkbox" id="check-teacher-1" onchange="saveState()" class="w-4 h-4 accent-amber-500 rounded shrink-0" />
+            <span><ruby>資料<rt>しりょう</rt></ruby>1（ジェット<ruby>機<rt>き</rt></ruby>5万<ruby>機分<rt>きぶん</rt></ruby>のグラフ）と<ruby>資料<rt>しりょう</rt></ruby>2を<ruby>確認<rt>かくにん</rt></ruby>したよ！</span>
+          </label>
+          <label class="flex items-center gap-2.5 text-sm text-slate-700 cursor-pointer">
+            <input type="checkbox" id="check-teacher-2" onchange="saveState()" class="w-4 h-4 accent-amber-500 rounded shrink-0" />
+            <span>WWFジャパンのURL（上の「URLをコピー」ボタン）を<ruby>先生<rt>せんせい</rt></ruby>に送る<ruby>準備<rt>じゅんび</rt></ruby>ができたよ！</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Navigation Footer -->
+      <div class="flex items-center justify-between gap-3 pt-2">
+        <button type="button" onclick="goToStep(1)" class="px-5 py-3 rounded-2xl bg-white border-2 border-slate-200 text-slate-700 font-bold text-sm sm:text-base hover:bg-slate-50 active:scale-95 transition-all">
+          ← ステップ1にもどる
+        </button>
+        <button type="button" onclick="goToStep(3)" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-extrabold text-sm sm:text-base shadow-md hover:from-emerald-600 hover:to-teal-600 active:scale-95 transition-all flex items-center gap-2">
+          <span>つぎへ：ステップ3「<ruby>終<rt>お</rt></ruby>わり」へ</span>
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== STEP 3: 終わり（結論）と 参考 ==================== -->
+    <section id="step-3" class="step-section hidden space-y-6">
+      <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-sky-200 flex flex-col sm:flex-row items-center gap-4">
+        <div class="shrink-0 float-slow" id="kame-step3"></div>
+        <div class="space-y-1 text-center sm:text-left">
+          <span class="inline-block bg-sky-100 text-sky-800 text-xs font-extrabold px-3 py-0.5 rounded-full">
+            ステップ 3 ／ 4
+          </span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-800">
+            「<ruby>終<rt>お</rt></ruby>わり（<ruby>結論<rt>けつろん</rt></ruby>）」と「<ruby>参考<rt>さんこう</rt></ruby>」を<ruby>考<rt>かんが</rt></ruby>えよう！
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            さいごのまとめだよ！「わかったこと」「<ruby>考<rt>かんが</rt></ruby>えたこと」「<ruby>伝<rt>つた</rt></ruby>えたいこと」の3つと、「<ruby>参考<rt>さんこう</rt></ruby>」を順番に書いていこう。
+          </p>
+        </div>
+      </div>
+
+      <!-- Reminder of Step 2 Notes -->
+      <div class="bg-emerald-50/80 rounded-2xl p-4 border-2 border-emerald-200 space-y-2">
+        <p class="font-extrabold text-emerald-900 text-sm">📌 ステップ2で書いたメモ（見ながらまとめよう！）</p>
+        <div id="step2-reminder-body" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm"></div>
+      </div>
+
+      <!-- 1. わかったこと -->
+      <div class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-sky-200 shadow-sm space-y-3">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h3 class="text-lg font-extrabold text-sky-900 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-xl bg-sky-500 text-white flex items-center justify-center text-sm font-black">1</span>
+            わかったこと
+          </h3>
+          <button type="button" onclick="toggleElement('hint-wakatta')" class="text-xs font-bold px-3 py-1.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300 hover:bg-amber-200">
+            💡 ヒントを見る
+          </button>
+        </div>
+        <p class="text-sm text-slate-600">
+          <ruby>資料<rt>しりょう</rt></ruby>1（800万トン／ジェット<ruby>機<rt>き</rt></ruby>5万<ruby>機分<rt>きぶん</rt></ruby>）と<ruby>資料<rt>しりょう</rt></ruby>2をふりかえって、全体としてわかったことを1〜2文で書こう！
+        </p>
+        <div id="hint-wakatta" class="hidden bg-amber-50 border border-amber-200 rounded-2xl p-3.5 text-xs sm:text-sm text-amber-950">
+          <p class="font-bold">🐢 書き出しの例：「2つの<ruby>資料<rt>しりょう</rt></ruby>から、<ruby>毎年<rt>まいとし</rt></ruby>すごくたくさんのプラスチックゴミが<ruby>海<rt>うみ</rt></ruby>に流れこみ、〇〇だということがわかりました。」</p>
+        </div>
+        <textarea
+          id="conclusion-wakatta"
+          rows="3"
+          oninput="saveState()"
+          placeholder="ここに「わかったこと」を書いてみよう…"
+          class="w-full rounded-2xl border-2 border-sky-200 p-3.5 text-base focus:outline-none focus:border-sky-500 bg-sky-50/20"
+        ></textarea>
+      </div>
+
+      <!-- 2. 考えたこと -->
+      <div class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-sky-200 shadow-sm space-y-3">
+        <h3 class="text-lg font-extrabold text-sky-900 flex items-center gap-2">
+          <span class="w-8 h-8 rounded-xl bg-sky-500 text-white flex items-center justify-center text-sm font-black">2</span>
+          <ruby>考<rt>かんが</rt></ruby>えたこと
+        </h3>
+        <p class="text-sm text-slate-600">
+          いまのきもちに合うボタンをタップしてね！カメくんが「どうしてそう思ったの？」と<ruby>質問<rt>しつもん</rt></ruby>してくれるよ。
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="showFeelingPrompt('おどろいた', 'ジェット機5万機分や、見つけた数字のどんなところにいちばんおどろいたの？')" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-sky-50 text-sky-800 border-2 border-sky-200 hover:bg-sky-100 active:scale-95">😲 おどろいた</button>
+          <button type="button" onclick="showFeelingPrompt('かわいそう', 'ウミガメや海の生きものたちは、どんなことで苦しんでいると思う？')" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-sky-50 text-sky-800 border-2 border-sky-200 hover:bg-sky-100 active:scale-95">😢 かわいそう</button>
+          <button type="button" onclick="showFeelingPrompt('こわい', 'このままゴミがふえつづけると、どんなことが起きそうでこわいと感じた？')" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-sky-50 text-sky-800 border-2 border-sky-200 hover:bg-sky-100 active:scale-95">😨 こわい</button>
+          <button type="button" onclick="showFeelingPrompt('くやしい', '人間が出したゴミのせいで海がよごれていることについて、どう思う？')" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-sky-50 text-sky-800 border-2 border-sky-200 hover:bg-sky-100 active:scale-95">😣 くやしい</button>
+          <button type="button" onclick="showFeelingPrompt('なんとかしたい', 'きれいな海とカメを守るために、どんなことから変えていきたいと思った？')" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-sky-50 text-sky-800 border-2 border-sky-200 hover:bg-sky-100 active:scale-95">🔥 なんとかしたい</button>
+        </div>
+
+        <div id="feeling-prompt-box" class="hidden bg-teal-50 border-2 border-teal-200 rounded-2xl p-3.5 text-sm text-teal-900 font-bold flex items-start gap-2.5">
+          <span class="text-xl shrink-0">🐢</span>
+          <p id="feeling-prompt-text"></p>
+        </div>
+
+        <textarea
+          id="conclusion-kangaeta"
+          rows="3"
+          oninput="saveState()"
+          placeholder="ここに「考えたこと・思ったこと」を書いてみよう…"
+          class="w-full rounded-2xl border-2 border-sky-200 p-3.5 text-base focus:outline-none focus:border-sky-500 bg-sky-50/20"
+        ></textarea>
+      </div>
+
+      <!-- 3. 伝えたいこと -->
+      <div class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-sky-200 shadow-sm space-y-3">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h3 class="text-lg font-extrabold text-sky-900 flex items-center gap-2">
+            <span class="w-8 h-8 rounded-xl bg-sky-500 text-white flex items-center justify-center text-sm font-black">3</span>
+            <ruby>伝<rt>つた</rt></ruby>えたいこと
+          </h3>
+        </div>
+        <p class="text-sm text-slate-600">
+          クラスのみんなにやってほしいことを、下のアイデアからえらんで考えてみよう！
+        </p>
+
+        <div class="flex flex-wrap gap-2" id="action-chips-container"></div>
+
+        <div id="action-prompt-box" class="hidden bg-amber-50 border-2 border-amber-200 rounded-2xl p-3.5 text-sm text-amber-950 font-bold flex items-start gap-2.5">
+          <span class="text-xl shrink-0">🐢</span>
+          <p id="action-prompt-text"></p>
+        </div>
+
+        <textarea
+          id="conclusion-tsutaetai"
+          rows="3"
+          oninput="saveState()"
+          placeholder="ここに「みんなに伝えたいこと」を書いてみよう…"
+          class="w-full rounded-2xl border-2 border-sky-200 p-3.5 text-base focus:outline-none focus:border-sky-500 bg-sky-50/20"
+        ></textarea>
+      </div>
+
+      <!-- 4. 参考（さんこう） -->
+      <div class="bg-rose-50 rounded-3xl p-5 sm:p-6 border-2 border-rose-200 shadow-sm space-y-3">
+        <h3 class="text-lg font-extrabold text-rose-900 flex items-center gap-2">
+          <span class="w-8 h-8 rounded-xl bg-rose-500 text-white flex items-center justify-center text-sm font-black">4</span>
+          <ruby>参考<rt>さんこう</rt></ruby>（つかった<ruby>資料<rt>しりょう</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>）
+        </h3>
+        <p class="text-xs sm:text-sm text-rose-800">
+          つかったWWFジャパンのページが入っているよ。ほかの本やサイトも使ったら書きくわえてね。
+        </p>
+
+        <div class="space-y-2">
+          <input
+            type="text"
+            id="reference-title"
+            oninput="saveState()"
+            class="w-full rounded-xl border-2 border-rose-200 px-3.5 py-2.5 text-sm sm:text-base bg-white focus:outline-none focus:border-rose-400"
+          />
+          <input
+            type="text"
+            id="reference-url"
+            oninput="saveState()"
+            class="w-full rounded-xl border-2 border-rose-200 px-3.5 py-2 text-xs sm:text-sm text-slate-600 bg-white focus:outline-none focus:border-rose-400"
+          />
+        </div>
+
+        <div class="bg-white/90 rounded-xl p-3 border border-rose-200 text-xs sm:text-sm text-rose-900">
+          <strong>💡 <ruby>紙<rt>かみ</rt></ruby>のワークシートのピンクのらんに書くとき：</strong><br />
+          ほそいスペースなので、<strong>「WWFジャパン ホームページ『<ruby>海洋<rt>かいよう</rt></ruby>プラスチック<ruby>問題<rt>もんだい</rt></ruby>について』」</strong>と書くとスッキリきれいにおさまるよ！
+        </div>
+      </div>
+
+      <!-- Navigation Footer -->
+      <div class="flex items-center justify-between gap-3 pt-2">
+        <button type="button" onclick="goToStep(2)" class="px-5 py-3 rounded-2xl bg-white border-2 border-slate-200 text-slate-700 font-bold text-sm sm:text-base hover:bg-slate-50 active:scale-95 transition-all">
+          ← ステップ2にもどる
+        </button>
+        <button type="button" onclick="goToStep(4)" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-500 text-white font-extrabold text-sm sm:text-base shadow-md hover:from-sky-600 hover:to-indigo-600 active:scale-95 transition-all flex items-center gap-2">
+          <span>つぎへ：<ruby>完成<rt>かんせい</rt></ruby>イメージを見る</span>
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== STEP 4: 完成イメージ（プリントにうつそう！） ==================== -->
+    <section id="step-4" class="step-section hidden space-y-6">
+      <div class="no-print bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-amber-300 flex flex-col sm:flex-row items-center gap-4">
+        <div class="shrink-0 float-slow" id="kame-step4"></div>
+        <div class="space-y-1 text-center sm:text-left">
+          <span class="inline-block bg-amber-100 text-amber-800 text-xs font-extrabold px-3 py-0.5 rounded-full">
+            ステップ 4 ／ 4（<ruby>完成<rt>かんせい</rt></ruby>！）
+          </span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-800">
+            <ruby>完成<rt>かんせい</rt></ruby>イメージ（プリントにうつそう！）
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600">
+            すごくよくがんばったね、<ruby>可弥<rt>かや</rt></ruby>くん！この<ruby>画面<rt>がめん</rt></ruby>を見ながら、<ruby>紙<rt>かみ</rt></ruby>のワークシートでていねいに清書しよう！
+          </p>
+        </div>
+      </div>
+
+      <!-- Preview Controls -->
+      <div class="no-print flex flex-wrap items-center justify-between gap-3 bg-white rounded-2xl p-3.5 border-2 border-sky-200 shadow-sm">
+        <button
+          type="button"
+          id="writing-mode-toggle"
+          onclick="toggleWritingMode()"
+          class="px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-sky-100 text-sky-800 border-2 border-sky-300 hover:bg-sky-200 transition-all"
+        >
+          いま：たてがき（よこがきにする）
+        </button>
+        <button
+          type="button"
+          onclick="window.print()"
+          class="px-4 py-2 rounded-xl bg-slate-800 text-white text-xs sm:text-sm font-bold hover:bg-slate-700 active:scale-95 transition-all flex items-center gap-1.5"
+        >
+          <span>🖨️</span> いんさつする
+        </button>
+      </div>
+
+      <!-- Faithful 3-Column Right-to-Left Paper Worksheet Replica -->
+      <div id="print-worksheet-area" class="bg-[#3b5b8c] p-3 sm:p-5 rounded-3xl shadow-lg border-4 border-[#2c456b]">
+        <div class="flex justify-center mb-3">
+          <div class="bg-white px-5 py-1.5 rounded-md font-extrabold text-slate-800 text-sm sm:text-base shadow-sm">
+            <ruby>調<rt>しら</rt></ruby>べたことをまとめよう。
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-3">
+          <!-- LEFT COLUMN: 終わり（結論） + Pink 参考 Strip -->
+          <div class="flex flex-col bg-[#cde0f5] p-2 rounded-xl border-2 border-[#9ec1e6] order-3 lg:order-1">
+            <div class="bg-[#b7d3f2] text-center font-extrabold text-slate-800 py-1.5 rounded-lg mb-2 text-sm sm:text-base">
+              <ruby>終<rt>お</rt></ruby>わり（<ruby>結論<rt>けつろん</rt></ruby>）
+            </div>
+            <div class="flex-1 flex gap-1.5 min-h-[320px]">
+              <!-- Pink 参考 Strip on Far Left -->
+              <div class="w-16 sm:w-20 bg-[#f6cdd0] rounded-lg p-2 flex flex-col items-center border border-rose-200 shrink-0">
+                <div class="text-xs font-extrabold text-rose-900 mb-1"><ruby>参考<rt>さんこう</rt></ruby></div>
+                <div id="preview-reference" class="preview-text vertical-text text-[11px] text-slate-800 flex-1 overflow-auto w-full"></div>
+              </div>
+              <!-- Main White Conclusion Box -->
+              <div class="flex-1 bg-white rounded-lg p-3 border border-sky-200 flex flex-col">
+                <div class="text-[11px] font-bold text-sky-800 mb-1.5 border-b border-sky-100 pb-1">
+                  わかったこと・<ruby>考<rt>かんが</rt></ruby>えたこと・<ruby>伝<rt>つた</rt></ruby>えたいこと
+                </div>
+                <div id="preview-conclusion" class="preview-text vertical-text text-xs sm:text-sm text-slate-800 flex-1 overflow-auto"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MIDDLE COLUMN: 中（資料からわかること） -->
+          <div class="flex flex-col bg-[#d7ead5] p-2 rounded-xl border-2 border-[#aed4aa] order-2">
+            <div class="bg-[#c2e0bf] text-center font-extrabold text-slate-800 py-1.5 rounded-lg mb-2 text-sm sm:text-base">
+              <ruby>中<rt>なか</rt></ruby>（<ruby>資料<rt>しりょう</rt></ruby>からわかること）
+            </div>
+            <div class="flex-1 grid grid-cols-2 gap-2 min-h-[320px]">
+              <!-- 統計資料2 (Left side of middle column, matching paper) -->
+              <div class="bg-white rounded-lg p-2.5 border border-emerald-200 flex flex-col justify-between">
+                <div id="preview-data-2" class="preview-text vertical-text text-xs text-slate-800 flex-1 overflow-auto"></div>
+                <div class="mt-2 pt-1.5 border-t border-emerald-100 text-center text-[11px] font-extrabold text-emerald-900 bg-emerald-50 rounded py-1">
+                  <ruby>統計資料<rt>とうけいしりょう</rt></ruby>2
+                </div>
+              </div>
+              <!-- 統計資料1 (Right side of middle column, matching paper) -->
+              <div class="bg-white rounded-lg p-2.5 border border-emerald-200 flex flex-col justify-between gap-2">
+                <!-- Mini SVG of Scale & 50,000 Jets -->
+                <div class="bg-slate-50 rounded-md p-1.5 border border-slate-200 shrink-0">
+                  <svg viewBox="0 0 180 62" class="w-full h-auto" aria-hidden="true">
+                    <circle cx="32" cy="30" r="14" fill="#fff" stroke="#1e3a8a" stroke-width="2.5"/>
+                    <line x1="32" y1="30" x2="26" y2="39" stroke="#1e3a8a" stroke-width="2"/>
+                    <rect x="20" y="9" width="24" height="6" rx="2" fill="#64748b"/>
+                    <text x="32" y="56" text-anchor="middle" font-size="8.5" font-weight="800" fill="#0f172a">8,000,000t/年</text>
+                    <text x="86" y="34" text-anchor="middle" font-size="16" font-weight="900" fill="#1e3a8a">≒</text>
+                    <path d="M112 26 L138 20 L144 20 L170 26 L170 30 L144 28 L138 28 L112 30 Z" fill="#1e3a8a"/>
+                    <ellipse cx="141" cy="24" rx="6" ry="9" fill="#1e3a8a"/>
+                    <text x="141" y="56" text-anchor="middle" font-size="8.5" font-weight="800" fill="#0f172a">×50,000機</text>
+                  </svg>
+                </div>
+                <div id="preview-data-1" class="preview-text vertical-text text-xs text-slate-800 flex-1 overflow-auto"></div>
+                <div class="pt-1.5 border-t border-emerald-100 text-center text-[11px] font-extrabold text-emerald-900 bg-emerald-50 rounded py-1 shrink-0">
+                  <ruby>統計資料<rt>とうけいしりょう</rt></ruby>1
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: はじめ (Soft Yellow) -->
+          <div class="flex flex-col bg-[#fce88f] p-2 rounded-xl border-2 border-[#e8cc54] order-1 lg:order-3">
+            <div class="bg-[#f9dc66] text-center font-extrabold text-slate-800 py-1.5 rounded-lg mb-2 text-sm sm:text-base">
+              はじめ
+            </div>
+            <div class="flex-1 bg-white/95 rounded-lg p-3 border border-amber-200 min-h-[320px] overflow-auto">
+              <div class="preview-text vertical-text text-xs sm:text-sm text-slate-800 h-full">
+                <p class="mb-2">わたしは、海のゴミ問題を調べました。</p>
+                <p>調べたきっかけや理由は、科学者がしんだカメのおなかを調べてみたところ、プラスチックゴミがたくさんあったことを聞いたからです。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Final Self-Check List -->
+      <div class="no-print bg-white rounded-3xl p-5 sm:p-6 border-2 border-emerald-200 shadow-sm space-y-3">
+        <h3 class="text-lg font-extrabold text-emerald-900 flex items-center gap-2">
+          <span>🌟</span> さいごのチェックリスト
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <label class="flex items-center gap-3 p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200 cursor-pointer">
+            <input type="checkbox" id="check-final-1" onchange="saveState()" class="w-5 h-5 accent-emerald-500 rounded shrink-0" />
+            <span class="text-sm font-medium text-slate-700"><ruby>漢字<rt>かんじ</rt></ruby>をまちがえずに書いたかな？</span>
+          </label>
+          <label class="flex items-center gap-3 p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200 cursor-pointer">
+            <input type="checkbox" id="check-final-2" onchange="saveState()" class="w-5 h-5 accent-emerald-500 rounded shrink-0" />
+            <span class="text-sm font-medium text-slate-700">ていねいな字で書けたかな？</span>
+          </label>
+          <label class="flex items-center gap-3 p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200 cursor-pointer">
+            <input type="checkbox" id="check-final-3" onchange="saveState()" class="w-5 h-5 accent-emerald-500 rounded shrink-0" />
+            <span class="text-sm font-medium text-slate-700">文のおわりに<ruby>句点<rt>くてん</rt></ruby>「。」をつけたかな？</span>
+          </label>
+          <label class="flex items-center gap-3 p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200 cursor-pointer">
+            <input type="checkbox" id="check-final-4" onchange="saveState()" class="w-5 h-5 accent-emerald-500 rounded shrink-0" />
+            <span class="text-sm font-medium text-slate-700">ピンクのらんに「<ruby>参考<rt>さんこう</rt></ruby>」を書いたかな？</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="no-print flex items-center justify-between gap-3 pt-2">
+        <button type="button" onclick="goToStep(3)" class="px-5 py-3 rounded-2xl bg-white border-2 border-slate-200 text-slate-700 font-bold text-sm sm:text-base hover:bg-slate-50 active:scale-95 transition-all">
+          ← ステップ3にもどる
+        </button>
+        <button type="button" onclick="goToStep(1)" class="px-5 py-3 rounded-2xl bg-sky-100 text-sky-800 border-2 border-sky-300 font-bold text-sm sm:text-base hover:bg-sky-200 active:scale-95 transition-all">
+          ステップ1から見直す
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== RESET MODAL ==================== -->
+  <div id="reset-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-xl border-2 border-sky-200 space-y-4 text-center">
+      <div class="text-4xl">🐢</div>
+      <h3 class="text-lg font-extrabold text-slate-800">はじめからやり<ruby>直<rt>なお</rt></ruby>す？</h3>
+      <p class="text-sm text-slate-600">
+        いままで書いたメモやチェックがぜんぶ消えて、さいしょにもどるよ。ほんとうにやり<ruby>直<rt>なお</rt></ruby>してもいいかな？
+      </p>
+      <div class="flex items-center justify-center gap-3 pt-2">
+        <button type="button" onclick="closeResetModal()" class="flex-1 py-2.5 rounded-2xl border-2 border-slate-200 font-bold text-slate-600 hover:bg-slate-50">
+          やめる
+        </button>
+        <button type="button" onclick="confirmReset()" class="flex-1 py-2.5 rounded-2xl bg-rose-500 text-white font-extrabold hover:bg-rose-600 shadow-sm">
+          やり直す
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST ==================== -->
+  <div id="toast" class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-40 hidden bg-slate-800 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full shadow-lg"></div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    const STORAGE_KEY = 'kaya_ocean_wwf_v2';
+    const WWF_URL = 'https://www.wwf.or.jp/activities/basicinfo/3776.html';
+
+    // Cute SVG Turtle Mascot (カメくん)
+    const KAME_SVG = `
+      <svg viewBox="0 0 96 96" class="w-20 h-20 sm:w-24 sm:h-24 drop-shadow-sm" aria-label="カメくん">
+        <ellipse cx="48" cy="82" rx="34" ry="7" fill="#bae6fd" opacity="0.7"/>
+        <ellipse cx="22" cy="44" rx="11" ry="6" transform="rotate(-25 22 44)" fill="#6ee7b7" stroke="#065f46" stroke-width="2.5"/>
+        <ellipse cx="74" cy="44" rx="11" ry="6" transform="rotate(25 74 44)" fill="#6ee7b7" stroke="#065f46" stroke-width="2.5"/>
+        <ellipse cx="28" cy="68" rx="9" ry="5" transform="rotate(30 28 68)" fill="#6ee7b7" stroke="#065f46" stroke-width="2.5"/>
+        <ellipse cx="68" cy="68" rx="9" ry="5" transform="rotate(-30 68 68)" fill="#6ee7b7" stroke="#065f46" stroke-width="2.5"/>
+        <ellipse cx="48" cy="54" rx="25" ry="22" fill="#10b981" stroke="#065f46" stroke-width="3"/>
+        <polygon points="48,37 61,45 58,62 48,69 38,62 35,45" fill="#34d399" stroke="#065f46" stroke-width="2"/>
+        <circle cx="48" cy="24" r="13" fill="#6ee7b7" stroke="#065f46" stroke-width="2.5"/>
+        <circle cx="39" cy="26" r="2.5" fill="#fda4af" opacity="0.85"/>
+        <circle cx="57" cy="26" r="2.5" fill="#fda4af" opacity="0.85"/>
+        <circle cx="43" cy="22" r="2.2" fill="#064e3b"/>
+        <circle cx="53" cy="22" r="2.2" fill="#064e3b"/>
+        <circle cx="43.7" cy="21.2" r="0.7" fill="#ffffff"/>
+        <circle cx="53.7" cy="21.2" r="0.7" fill="#ffffff"/>
+        <path d="M44 28 Q48 32 52 28" fill="none" stroke="#064e3b" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    `;
+
+    const ACTION_CHIPS = [
+      { id: 'bottle', icon: '🧴', label: 'マイボトルを使う', prompt: 'マイボトルを使うと、どんなゴミを減らせるかな？みんなにどう呼びかけよう？' },
+      { id: 'ecobag', icon: '🛍️', label: 'エコバッグを持つ', prompt: 'レジぶくろのかわりにエコバッグを持つと、ウミガメにとってどんな良いことがあるかな？' },
+      { id: 'sort', icon: '♻️', label: 'ゴミを正しく分ける', prompt: 'ゴミを正しく分別すると、どうして海に行くゴミが減ると思う？' },
+      { id: 'nolitter', icon: '🚫', label: 'ポイ捨てをしない', prompt: '街でポイ捨てをしないことが、どうして海の生きものを守ることにつながるのかな？' },
+      { id: 'reduce', icon: '🌿', label: 'プラスチックを減らす', prompt: '毎日の生活の中で、どんなプラスチックを減らせそうかな？' }
+    ];
+
+    let state = {
+      currentStep: 1,
+      furiganaOn: true,
+      verticalPreview: true,
+      checks: {
+        step1_1: false,
+        step1_2: false,
+        teacher_1: false,
+        teacher_2: false,
+        final_1: false,
+        final_2: false,
+        final_3: false,
+        final_4: false
+      },
+      data1Summary: '',
+      data2Title: '',
+      data2Summary: '',
+      selectedSearchHint: null,
+      conclusion: {
+        wakatta: '',
+        kangaeta: '',
+        tsutaetai: ''
+      },
+      selectedActions: [],
+      referenceTitle: 'WWFジャパン「海洋プラスチック問題について」',
+      referenceUrl: WWF_URL
+    };
+
+    window.onload = function () {
+      ['kame-step1', 'kame-step2', 'kame-step3', 'kame-step4'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = KAME_SVG;
+      });
+
+      loadState();
+      applyFuriganaUI();
+      renderActionChips();
+      syncInputsFromState();
+      goToStep(state.currentStep || 1, false);
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        state = {
+          ...state,
+          ...parsed,
+          checks: { ...state.checks, ...(parsed.checks || {}) },
+          conclusion: { ...state.conclusion, ...(parsed.conclusion || {}) }
+        };
+      } catch (e) {
+        console.warn('Load failed:', e);
+      }
+    }
+
+    function saveState() {
+      state.checks.step1_1 = document.getElementById('check-step1-1')?.checked || false;
+      state.checks.step1_2 = document.getElementById('check-step1-2')?.checked || false;
+      state.checks.teacher_1 = document.getElementById('check-teacher-1')?.checked || false;
+      state.checks.teacher_2 = document.getElementById('check-teacher-2')?.checked || false;
+      state.checks.final_1 = document.getElementById('check-final-1')?.checked || false;
+      state.checks.final_2 = document.getElementById('check-final-2')?.checked || false;
+      state.checks.final_3 = document.getElementById('check-final-3')?.checked || false;
+      state.checks.final_4 = document.getElementById('check-final-4')?.checked || false;
+
+      state.data1Summary = document.getElementById('data1-summary')?.value || '';
+      state.data2Title = document.getElementById('data2-title')?.value || '';
+      state.data2Summary = document.getElementById('data2-summary')?.value || '';
+
+      state.conclusion.wakatta = document.getElementById('conclusion-wakatta')?.value || '';
+      state.conclusion.kangaeta = document.getElementById('conclusion-kangaeta')?.value || '';
+      state.conclusion.tsutaetai = document.getElementById('conclusion-tsutaetai')?.value || '';
+
+      state.referenceTitle = document.getElementById('reference-title')?.value || '';
+      state.referenceUrl = document.getElementById('reference-url')?.value || '';
+
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        flashSaveStatus();
+      } catch (e) {
+        console.warn('Save failed:', e);
+      }
+    }
+
+    function syncInputsFromState() {
+      document.getElementById('check-step1-1').checked = !!state.checks.step1_1;
+      document.getElementById('check-step1-2').checked = !!state.checks.step1_2;
+      document.getElementById('check-teacher-1').checked = !!state.checks.teacher_1;
+      document.getElementById('check-teacher-2').checked = !!state.checks.teacher_2;
+      document.getElementById('check-final-1').checked = !!state.checks.final_1;
+      document.getElementById('check-final-2').checked = !!state.checks.final_2;
+      document.getElementById('check-final-3').checked = !!state.checks.final_3;
+      document.getElementById('check-final-4').checked = !!state.checks.final_4;
+
+      document.getElementById('data1-summary').value = state.data1Summary;
+      document.getElementById('data2-title').value = state.data2Title;
+      document.getElementById('data2-summary').value = state.data2Summary;
+
+      document.getElementById('conclusion-wakatta').value = state.conclusion.wakatta;
+      document.getElementById('conclusion-kangaeta').value = state.conclusion.kangaeta;
+      document.getElementById('conclusion-tsutaetai').value = state.conclusion.tsutaetai;
+
+      document.getElementById('reference-title').value = state.referenceTitle;
+      document.getElementById('reference-url').value = state.referenceUrl;
+    }
+
+    function flashSaveStatus() {
+      const badge = document.getElementById('save-status');
+      if (!badge) return;
+      badge.classList.remove('opacity-80');
+      badge.classList.add('opacity-100', 'scale-105');
+      setTimeout(() => {
+        badge.classList.remove('opacity-100', 'scale-105');
+        badge.classList.add('opacity-80');
+      }, 600);
+    }
+
+    function toggleFurigana() {
+      state.furiganaOn = !state.furiganaOn;
+      applyFuriganaUI();
+      saveState();
+    }
+
+    function applyFuriganaUI() {
+      const btn = document.getElementById('furigana-toggle');
+      if (state.furiganaOn) {
+        document.body.classList.remove('hide-furigana');
+        btn.textContent = 'ふりがな：ON';
+        btn.setAttribute('aria-pressed', 'true');
+        btn.className = 'px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold border-2 transition-all shadow-sm bg-sky-500 text-white border-sky-600 hover:bg-sky-600 active:scale-95';
+      } else {
+        document.body.classList.add('hide-furigana');
+        btn.textContent = 'ふりがな：OFF';
+        btn.setAttribute('aria-pressed', 'false');
+        btn.className = 'px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold border-2 transition-all shadow-sm bg-slate-100 text-slate-600 border-slate-300 hover:bg-slate-200 active:scale-95';
+      }
+    }
+
+    function goToStep(stepNum, shouldScroll = true) {
+      state.currentStep = stepNum;
+      saveState();
+
+      for (let i = 1; i <= 4; i++) {
+        const sec = document.getElementById(`step-${i}`);
+        const tab = document.getElementById(`tab-${i}`);
+        const badge = tab.querySelector('.step-badge');
+
+        if (i === stepNum) {
+          sec.classList.remove('hidden');
+          tab.className = 'step-tab flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 px-2 rounded-2xl border-2 text-xs sm:text-sm font-bold transition-all bg-sky-500 text-white border-sky-600 shadow-sm';
+          badge.className = 'w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0 step-badge bg-white text-sky-600';
+        } else {
+          sec.classList.add('hidden');
+          tab.className = 'step-tab flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 py-2 px-2 rounded-2xl border-2 text-xs sm:text-sm font-bold transition-all bg-white text-slate-600 border-sky-100 hover:bg-sky-50';
+          badge.className = 'w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0 step-badge bg-sky-100 text-sky-700';
+        }
+      }
+
+      document.getElementById('progress-bar').style.width = `${stepNum * 25}%`;
+
+      if (stepNum === 3) renderStep2Reminder();
+      if (stepNum === 4) renderWorksheetPreview();
+
+      if (shouldScroll) window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function copyWwfUrl() {
+      const temp = document.createElement('textarea');
+      temp.value = WWF_URL;
+      temp.style.position = 'fixed';
+      temp.style.opacity = '0';
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        showToast('WWFのURLをコピーしたよ！先生に送れるね。');
+      } catch (e) {
+        showToast('コピーできなかったよ。上のURLをえらんでコピーしてね。');
+      }
+      document.body.removeChild(temp);
+    }
+
+    function selectSearchHint(num, title, message) {
+      state.selectedSearchHint = num;
+      document.querySelectorAll('.search-hint-card').forEach((card, idx) => {
+        if (idx + 1 === num) {
+          card.classList.add('ring-4', 'ring-sky-200', 'border-sky-500', 'bg-sky-50');
+        } else {
+          card.classList.remove('ring-4', 'ring-sky-200', 'border-sky-500', 'bg-sky-50');
+        }
+      });
+      const bubble = document.getElementById('search-hint-bubble');
+      document.getElementById('search-hint-bubble-text').textContent = `「${title}」をさがすんだね！ ${message}`;
+      bubble.classList.remove('hidden');
+      saveState();
+    }
+
+    function renderStep2Reminder() {
+      const container = document.getElementById('step2-reminder-body');
+      const d1 = state.data1Summary.trim() || '（ステップ2でまだ書かれていないよ）';
+      const d2Title = state.data2Title.trim() ? `【${escapeHtml(state.data2Title)}】 ` : '';
+      const d2 = state.data2Summary.trim() || '（ステップ2でまだ書かれていないよ）';
+
+      container.innerHTML = `
+        <div class="bg-white rounded-xl p-3 border border-emerald-200">
+          <p class="font-extrabold text-emerald-800 text-xs">統計資料1（800万トン／ジェット機5万機分）</p>
+          <p class="text-slate-700 mt-1">${escapeHtml(d1)}</p>
+        </div>
+        <div class="bg-white rounded-xl p-3 border border-emerald-200">
+          <p class="font-extrabold text-emerald-800 text-xs">統計資料2 ${d2Title}</p>
+          <p class="text-slate-700 mt-1">${escapeHtml(d2)}</p>
+        </div>
+      `;
+    }
+
+    function showFeelingPrompt(label, promptText) {
+      const box = document.getElementById('feeling-prompt-box');
+      document.getElementById('feeling-prompt-text').textContent = `「${label}」をえらんだね！ ${promptText}`;
+      box.classList.remove('hidden');
+    }
+
+    function renderActionChips() {
+      const container = document.getElementById('action-chips-container');
+      container.innerHTML = '';
+      ACTION_CHIPS.forEach(chip => {
+        const active = state.selectedActions.includes(chip.id);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.onclick = () => toggleActionChip(chip);
+        btn.className = `px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold border-2 transition-all active:scale-95 flex items-center gap-1.5 ${
+          active
+            ? 'bg-amber-100 border-amber-400 text-amber-950 ring-2 ring-amber-200'
+            : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-sky-50 hover:border-sky-200'
+        }`;
+        btn.innerHTML = `<span>${chip.icon}</span><span>${chip.label}</span>`;
+        container.appendChild(btn);
+      });
+    }
+
+    function toggleActionChip(chip) {
+      const idx = state.selectedActions.indexOf(chip.id);
+      if (idx !== -1) {
+        state.selectedActions.splice(idx, 1);
+      } else {
+        state.selectedActions.push(chip.id);
+      }
+      const box = document.getElementById('action-prompt-box');
+      document.getElementById('action-prompt-text').textContent = `「${chip.label}」いいね！ ${chip.prompt}`;
+      box.classList.remove('hidden');
+      saveState();
+      renderActionChips();
+    }
+
+    function renderWorksheetPreview() {
+      // Data 1
+      const p1 = document.getElementById('preview-data-1');
+      p1.innerHTML = state.data1Summary.trim()
+        ? `<p>${escapeHtml(state.data1Summary)}</p>`
+        : '<span class="text-slate-400">（ステップ2で資料1のメモを書くとここに出るよ）</span>';
+
+      // Data 2
+      const p2 = document.getElementById('preview-data-2');
+      let d2Html = '';
+      if (state.data2Title.trim()) {
+        d2Html += `<p class="font-bold text-emerald-900 mb-1">【${escapeHtml(state.data2Title)}】</p>`;
+      }
+      if (state.data2Summary.trim()) {
+        d2Html += `<p>${escapeHtml(state.data2Summary)}</p>`;
+      }
+      p2.innerHTML = d2Html || '<span class="text-slate-400">（ステップ2で資料2のメモを書くとここに出るよ）</span>';
+
+      // Conclusion
+      const conc = document.getElementById('preview-conclusion');
+      const parts = [
+        state.conclusion.wakatta,
+        state.conclusion.kangaeta,
+        state.conclusion.tsutaetai
+      ].filter(t => t && t.trim() !== '');
+      conc.innerHTML = parts.length
+        ? parts.map(t => `<p class="mb-2">${escapeHtml(t)}</p>`).join('')
+        : '<span class="text-slate-400">（ステップ3で書くとここに出るよ）</span>';
+
+      // Reference
+      const refEl = document.getElementById('preview-reference');
+      refEl.textContent = state.referenceTitle.trim() || 'WWFジャパン「海洋プラスチック問題について」';
+
+      applyWritingModeUI();
+    }
+
+    function toggleWritingMode() {
+      state.verticalPreview = !state.verticalPreview;
+      applyWritingModeUI();
+      saveState();
+    }
+
+    function applyWritingModeUI() {
+      const btn = document.getElementById('writing-mode-toggle');
+      const texts = document.querySelectorAll('.preview-text');
+      if (state.verticalPreview) {
+        texts.forEach(el => {
+          el.classList.add('vertical-text');
+          el.classList.remove('horizontal-text');
+        });
+        btn.textContent = 'いま：たてがき（よこがきにする）';
+      } else {
+        texts.forEach(el => {
+          el.classList.remove('vertical-text');
+          el.classList.add('horizontal-text');
+        });
+        btn.textContent = 'いま：よこがき（たてがきにする）';
+      }
+    }
+
+    function toggleElement(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('hidden');
+    }
+
+    function openResetModal() {
+      document.getElementById('reset-modal').classList.remove('hidden');
+    }
+
+    function closeResetModal() {
+      document.getElementById('reset-modal').classList.add('hidden');
+    }
+
+    function confirmReset() {
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (e) {}
+      location.reload();
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 2800);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+  </script>
+</body>
+</html>
