@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>社会・冬休みの宿題 | Ataの勉強部屋</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">← 教科リスト</a>
+  <h1>社会・冬休みの宿題</h1>
+  <p class="sub">単元ごとに「まず覚える → クイズ」の順でやろう。終わったらプリントに書いてみてね。バッジはこのiPadに保存されるよ。</p>
+  <div id="units"></div>
+  <footer>design.feridun.info/ata/social</footer>
+</div>
+<script>
+var UNITS = [
+  [2, "日本の人口、資源・エネルギー"],
+  [3, "日本の産業、交通・通信"],
+  [4, "九州地方"],
+  [5, "中国・四国地方"],
+  [6, "近畿地方"],
+  [7, "中部地方"],
+  [8, "関東地方"],
+  [9, "東北地方、北海道地方"],
+  [10, "安土桃山時代"]
+];
+var prog = {};
+try { prog = JSON.parse(localStorage.getItem("ata-progress") || "{}"); } catch (e) {}
+var box = document.getElementById("units");
+UNITS.forEach(function (u) {
+  var pct = prog["social-" + u[0]];
+  var a = document.createElement("a");
+  a.className = "card";
+  a.href = "unit-" + u[0] + ".html";
+  a.innerHTML = (pct != null ? '<span class="badge">' + pct + "%</span>" : "") +
+    '<div class="t">単元' + u[0] + "　" + u[1] + "</div>" +
+    '<div class="d">' + (pct == null ? "まだやってない" : pct === 100 ? "全問正解！" : "もう一度やって100%を目指そう") + "</div>";
+  box.appendChild(a);
+});
+</script>
+</body>
+</html>
